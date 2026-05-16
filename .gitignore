@@ -1,0 +1,19 @@
+.DS_Store
+*.log
+*.tmp
+.env
+*.pem
+*.key
+*.crt
+*.p12
+*.jks
+node_modules/
+target/
+build/
+dist/
+__pycache__/
+.vscode/
+.idea/
+# Large deployment artifacts
+*.ear
+artifacts/*.ear

@@ -1,0 +1,3661 @@
+# extended LDIF
+#
+# LDAPv3
+# base <dc=example,dc=com> with scope subtree
+# filter: (objectClass=*)
+# requesting: ALL
+#
+
+# deletePermission, org.apache.directory.fortress.core.impl.AdminMgrImpl, Admin
+ Perms, ARBAC, example.com
+dn: ftOpNm=deletePermission,ftObjNm=org.apache.directory.fortress.core.impl.Ad
+ minMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 980a1ff6-ef15-42e8-baa9-c89fcad99117
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.deletePermission
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.deletePermiss
+ ion
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: deletePermission
+
+# OS-U, ARBAC, example.com
+dn: ou=OS-U,ou=ARBAC,dc=example,dc=com
+ou: OS-U
+objectclass: top
+objectclass: organizationalUnit
+description: Fortress User Organizational Units
+
+# ROLE_PERMOBJS, Roles, RBAC, example.com
+dn: cn=ROLE_PERMOBJS,ou=Roles,ou=RBAC,dc=example,dc=com
+cn: ROLE_PERMOBJS
+ftId: c37429e7-2207-4707-8772-47eac2dfaeea
+objectClass: top
+objectClass: ftRls
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: organizationalRole
+ftCstr: ROLE_PERMOBJS$0$$$$$$$
+description: Grants Permission Object page access in Fortress Web
+ftRoleName: ROLE_PERMOBJS
+
+# addInheritanceRole, org.apache.directory.fortress.core.impl.DelAdminMgrImpl, 
+ AdminPerms, ARBAC, example.com
+dn: ftOpNm=addInheritanceRole,ftObjNm=org.apache.directory.fortress.core.impl.
+ DelAdminMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: d00677db-5f6f-4d4a-a4a8-d6b4a80a7351
+cn: org.apache.directory.fortress.core.impl.DelAdminMgrImpl.addInheritanceRole
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.DelAdminMgrImpl.addInherit
+ anceRole
+ftObjNm: org.apache.directory.fortress.core.impl.DelAdminMgrImpl
+ftOpNm: addInheritanceRole
+
+# updateUserPolicy, org.apache.directory.fortress.core.impl.PwPolicyMgrImpl, Ad
+ minPerms, ARBAC, example.com
+dn: ftOpNm=updateUserPolicy,ftObjNm=org.apache.directory.fortress.core.impl.Pw
+ PolicyMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftRoles: fortress-web-user-admin
+ftId: 425ec457-46f6-4245-88d5-de00ffda61f6
+cn: org.apache.directory.fortress.core.impl.PwPolicyMgrImpl.updateUserPolicy
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.PwPolicyMgrImpl.updateUser
+ Policy
+ftObjNm: org.apache.directory.fortress.core.impl.PwPolicyMgrImpl
+ftOpNm: updateUserPolicy
+
+# deleteUser, org.apache.directory.fortress.core.impl.AdminMgrImpl, AdminPerms,
+  ARBAC, example.com
+dn: ftOpNm=deleteUser,ftObjNm=org.apache.directory.fortress.core.impl.AdminMgr
+ Impl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftRoles: fortress-web-user-admin
+ftId: 002f680a-29b5-4025-90e3-50460bcb14b7
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.deleteUser
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.deleteUser
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: deleteUser
+
+# searchAuthZs, org.apache.directory.fortress.core.impl.AuditMgrImpl, AdminPerm
+ s, ARBAC, example.com
+dn: ftOpNm=searchAuthZs,ftObjNm=org.apache.directory.fortress.core.impl.AuditM
+ grImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftRoles: fortress-web-audit-admin
+ftId: b026e9c6-5aae-4f5e-b911-9a968896d601
+cn: org.apache.directory.fortress.core.impl.AuditMgrImpl.searchAuthZs
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AuditMgrImpl.searchAuthZs
+ftObjNm: org.apache.directory.fortress.core.impl.AuditMgrImpl
+ftOpNm: searchAuthZs
+
+# dsdSets, org.apache.directory.fortress.core.impl.ReviewMgrImpl, AdminPerms, A
+ RBAC, example.com
+dn: ftOpNm=dsdSets,ftObjNm=org.apache.directory.fortress.core.impl.ReviewMgrIm
+ pl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 0ecf8aea-80c1-41cc-a3a0-35df46580ef5
+cn: org.apache.directory.fortress.core.impl.ReviewMgrImpl.dsdSets
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.ReviewMgrImpl.dsdSets
+ftObjNm: org.apache.directory.fortress.core.impl.ReviewMgrImpl
+ftOpNm: dsdSets
+
+# Client456, example.com
+dn: ou=Client456,dc=example,dc=com
+ou: Client456
+objectclass: top
+objectclass: organizationalUnit
+description: Client 456 test context
+
+# sessionPermissions, org.apache.directory.fortress.core.impl.DelAccessMgrImpl,
+  AdminPerms, ARBAC, example.com
+dn: ftOpNm=sessionPermissions,ftObjNm=org.apache.directory.fortress.core.impl.
+ DelAccessMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: ed51ccf3-44cf-4114-b207-062d4c587504
+cn: org.apache.directory.fortress.core.impl.DelAccessMgrImpl.sessionPermission
+ s
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.DelAccessMgrImpl.sessionPe
+ rmissions
+ftObjNm: org.apache.directory.fortress.core.impl.DelAccessMgrImpl
+ftOpNm: sessionPermissions
+
+# lockUserAccount, org.apache.directory.fortress.core.impl.AdminMgrImpl, AdminP
+ erms, ARBAC, example.com
+dn: ftOpNm=lockUserAccount,ftObjNm=org.apache.directory.fortress.core.impl.Adm
+ inMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftRoles: fortress-web-user-admin
+ftId: 19bbe6ae-beb3-4b92-85f6-136dcccda80f
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.lockUserAccount
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.lockUserAccou
+ nt
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: lockUserAccount
+
+# deleteRole, org.apache.directory.fortress.core.impl.AdminMgrImpl, AdminPerms,
+  ARBAC, example.com
+dn: ftOpNm=deleteRole,ftObjNm=org.apache.directory.fortress.core.impl.AdminMgr
+ Impl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 0985600d-3e4f-493e-933b-a05bfe37d4c9
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.deleteRole
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.deleteRole
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: deleteRole
+
+# fortress-web-audit-admin, AdminRoles, ARBAC, example.com
+dn: cn=fortress-web-audit-admin,ou=AdminRoles,ou=ARBAC,dc=example,dc=com
+roleOccupant: uid=test2,ou=People,dc=example,dc=com
+ftOSP: APP0
+ftId: c846b306-1e05-42c3-8911-29688a188890
+ftRange: [:]
+ftCstr: fortress-web-audit-admin$0$0000$0000$none$none$none$none$all
+ftOSU: DEV0
+cn: fortress-web-audit-admin
+objectClass: ftPools
+objectClass: top
+objectClass: ftRls
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: organizationalRole
+description: Fortress Auditor
+ftRoleName: fortress-web-audit-admin
+
+# ARBAC, example.com
+dn: ou=ARBAC,dc=example,dc=com
+ou: ARBAC
+objectclass: top
+objectclass: organizationalUnit
+description: Fortress Administrative RBAC Policies
+
+# grantPermission, org.apache.directory.fortress.core.impl.AdminMgrImpl, AdminP
+ erms, ARBAC, example.com
+dn: ftOpNm=grantPermission,ftObjNm=org.apache.directory.fortress.core.impl.Adm
+ inMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: e4de6bfd-af29-4128-b600-0cbfdbcb8d6b
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.grantPermission
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.grantPermissi
+ on
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: grantPermission
+
+# assignUser, org.apache.directory.fortress.core.impl.DelAdminMgrImpl, AdminPer
+ ms, ARBAC, example.com
+dn: ftOpNm=assignUser,ftObjNm=org.apache.directory.fortress.core.impl.DelAdmin
+ MgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 6744ff39-82d2-4633-aa57-59b67bc1f24b
+cn: org.apache.directory.fortress.core.impl.DelAdminMgrImpl.assignUser
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.DelAdminMgrImpl.assignUser
+ftObjNm: org.apache.directory.fortress.core.impl.DelAdminMgrImpl
+ftOpNm: assignUser
+
+# delete, org.apache.directory.fortress.core.impl.GroupMgrImpl, AdminPerms, ARB
+ AC, example.com
+dn: ftOpNm=delete,ftObjNm=org.apache.directory.fortress.core.impl.GroupMgrImpl
+ ,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftRoles: fortress-web-user-admin
+ftId: 020088a9-fd04-42b7-90c4-55f65dc608e7
+cn: org.apache.directory.fortress.core.impl.GroupMgrImpl.delete
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.GroupMgrImpl.delete
+ftObjNm: org.apache.directory.fortress.core.impl.GroupMgrImpl
+ftOpNm: delete
+
+# add, org.apache.directory.fortress.core.impl.GroupMgrImpl, AdminPerms, ARBAC,
+  example.com
+dn: ftOpNm=add,ftObjNm=org.apache.directory.fortress.core.impl.GroupMgrImpl,ou
+ =AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftRoles: fortress-web-user-admin
+ftId: 504bb337-c911-4b1a-a4c9-45fd57633bfe
+cn: org.apache.directory.fortress.core.impl.GroupMgrImpl.add
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.GroupMgrImpl.add
+ftObjNm: org.apache.directory.fortress.core.impl.GroupMgrImpl
+ftOpNm: add
+
+# Policies, example.com
+dn: ou=Policies,dc=example,dc=com
+ou: Policies
+objectclass: top
+objectclass: organizationalUnit
+description: Fortress Policies
+
+# View, manage-domains, AdminPerms, ARBAC, example.com
+dn: ftOpNm=View,ftObjNm=manage-domains,ou=AdminPerms,ou=ARBAC,dc=example,dc=co
+ m
+ftRoles: Admin
+ftId: 21c0ba4b-7fd2-487b-888c-004dd4ea7e80
+ftModCode: AdminMgrImpl.addPermission
+ftModifier: 9bf9d8e1-206c-4b8d-9cba-34ddf6a8d99a
+ftModId: 6a450e2d-5430-41da-9076-2b631d4e8b47
+cn: manage-domains.View
+objectClass: top
+objectClass: ftProperties
+objectClass: ftOperation
+objectClass: ftMods
+objectClass: organizationalRole
+ftPermName: manage-domains.View
+description: Archemy Admin Operation Name for Manage Domains
+ftObjNm: manage-domains
+ftOpNm: View
+
+# assignUser, org.apache.directory.fortress.core.impl.AdminMgrImpl, AdminPerms,
+  ARBAC, example.com
+dn: ftOpNm=assignUser,ftObjNm=org.apache.directory.fortress.core.impl.AdminMgr
+ Impl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftRoles: fortress-web-user-admin
+ftId: 8a355ca9-9315-49bf-8612-ab7f6c4dffcf
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.assignUser
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.assignUser
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: assignUser
+
+# read, org.apache.directory.fortress.core.impl.GroupMgrImpl, AdminPerms, ARBAC
+ , example.com
+dn: ftOpNm=read,ftObjNm=org.apache.directory.fortress.core.impl.GroupMgrImpl,o
+ u=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftRoles: fortress-web-user-admin
+ftId: 6a180b2c-4e2a-4b2f-93fc-87cafc737d1a
+cn: org.apache.directory.fortress.core.impl.GroupMgrImpl.read
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.GroupMgrImpl.read
+ftObjNm: org.apache.directory.fortress.core.impl.GroupMgrImpl
+ftOpNm: read
+
+# sessionPermissions, org.apache.directory.fortress.core.impl.AccessMgrImpl, Ad
+ minPerms, ARBAC, example.com
+dn: ftOpNm=sessionPermissions,ftObjNm=org.apache.directory.fortress.core.impl.
+ AccessMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: e7d5b2b0-d8fd-4001-a6ef-56777bb72994
+cn: org.apache.directory.fortress.core.impl.AccessMgrImpl.sessionPermissions
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AccessMgrImpl.sessionPermi
+ ssions
+ftObjNm: org.apache.directory.fortress.core.impl.AccessMgrImpl
+ftOpNm: sessionPermissions
+
+# findRoles, org.apache.directory.fortress.core.impl.ReviewMgrImpl, AdminPerms,
+  ARBAC, example.com
+dn: ftOpNm=findRoles,ftObjNm=org.apache.directory.fortress.core.impl.ReviewMgr
+ Impl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftRoles: fortress-web-user-admin
+ftId: 5e0c173b-15f8-43d5-8768-2c71993c739b
+cn: org.apache.directory.fortress.core.impl.ReviewMgrImpl.findRoles
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.ReviewMgrImpl.findRoles
+ftObjNm: org.apache.directory.fortress.core.impl.ReviewMgrImpl
+ftOpNm: findRoles
+
+# addRole, org.apache.directory.fortress.core.impl.AdminMgrImpl, AdminPerms, AR
+ BAC, example.com
+dn: ftOpNm=addRole,ftObjNm=org.apache.directory.fortress.core.impl.AdminMgrImp
+ l,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 5c72c58e-e918-4f56-acdd-1029fdddfa16
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.addRole
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.addRole
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: addRole
+
+# authorizedAdminRoles, org.apache.directory.fortress.core.impl.DelAccessMgrImp
+ l, AdminPerms, ARBAC, example.com
+dn: ftOpNm=authorizedAdminRoles,ftObjNm=org.apache.directory.fortress.core.imp
+ l.DelAccessMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 7d8cac5a-f16e-482e-8944-34ecaeb992dc
+cn: org.apache.directory.fortress.core.impl.DelAccessMgrImpl.authorizedAdminRo
+ les
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.DelAccessMgrImpl.authorize
+ dAdminRoles
+ftObjNm: org.apache.directory.fortress.core.impl.DelAccessMgrImpl
+ftOpNm: authorizedAdminRoles
+
+# View, manage-dimensions, AdminPerms, ARBAC, example.com
+dn: ftOpNm=View,ftObjNm=manage-dimensions,ou=AdminPerms,ou=ARBAC,dc=example,dc
+ =com
+ftRoles: Admin
+ftId: 0575b09a-7de8-424c-a24d-23fb327f771f
+ftModCode: AdminMgrImpl.addPermission
+ftModifier: 9bf9d8e1-206c-4b8d-9cba-34ddf6a8d99a
+ftModId: aed4c996-1970-4dda-acab-6b9b96241f7b
+cn: manage-dimensions.View
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: manage-dimensions.View
+description: Archemy Admin Operation Name for Manage Dimensions
+ftObjNm: manage-dimensions
+ftOpNm: View
+
+# Roles, RBAC, example.com
+dn: ou=Roles,ou=RBAC,dc=example,dc=com
+ou: Roles
+objectclass: top
+objectclass: organizationalUnit
+description: Fortress Roles
+
+# TOMCAT, Config, example.com
+dn: cn=TOMCAT,ou=Config,dc=example,dc=com
+cn: TOMCAT
+ftProps: accessmgr.implementation:org.apache.directory.fortress.core.impl.Acce
+ ssMgrImpl
+ftProps: adminperm.root:ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftProps: adminrole.root:ou=AdminRoles,ou=ARBAC,dc=example,dc=com
+ftProps: attr.delimiter:$
+ftProps: audit.root:${audits.dn}
+ftProps: auditmgr.implementation:org.apache.directory.fortress.core.impl.Audit
+ MgrImpl
+ftProps: authn.type:realm
+ftProps: clientside.sorting:true
+ftProps: config.realm:TOMCAT
+ftProps: field.length:130
+ftProps: gidNumber:5000
+ftProps: group.objectclass:configGroup
+ftProps: group.properties:configParameter
+ftProps: group.protocol:configProtocol
+ftProps: group.root:ou=Groups,dc=example,dc=com
+ftProps: ldap.filter.10:=
+ftProps: ldap.filter.11:>
+ftProps: ldap.filter.12:\\
+ftProps: ldap.filter.13:|
+ftProps: ldap.filter.14:~
+ftProps: ldap.filter.15:~
+ftProps: ldap.filter.1:!
+ftProps: ldap.filter.2:%
+ftProps: ldap.filter.3:&
+ftProps: ldap.filter.4:(
+ftProps: ldap.filter.5:)
+ftProps: ldap.filter.6:*
+ftProps: ldap.filter.7:+
+ftProps: ldap.filter.8:-
+ftProps: ldap.filter.9:/
+ftProps: ldap.filter.size:15
+ftProps: ldap.server.type:@SERVER_TYPE@
+ftProps: ldap.sub.10:3c
+ftProps: ldap.sub.11:3d
+ftProps: ldap.sub.12:3e
+ftProps: ldap.sub.13:5c
+ftProps: ldap.sub.14:7c
+ftProps: ldap.sub.15:7e
+ftProps: ldap.sub.1:21
+ftProps: ldap.sub.2:25
+ftProps: ldap.sub.3:26
+ftProps: ldap.sub.4:28
+ftProps: ldap.sub.5:29
+ftProps: ldap.sub.6:2a
+ftProps: ldap.sub.7:2b
+ftProps: ldap.sub.8:2d
+ftProps: ldap.sub.9:2f
+ftProps: perm.root:ou=Permissions,ou=RBAC,dc=example,dc=com
+ftProps: permou.root:ou=OS-P,ou=ARBAC,dc=example,dc=com
+ftProps: pwpolicy.root:ou=Policies,dc=example,dc=com
+ftProps: rfc2307:false
+ftProps: role.occupants:${role.occupants}
+ftProps: role.root:ou=Roles,ou=RBAC,dc=example,dc=com
+ftProps: sdconstraint.root:ou=Constraints,ou=RBAC,dc=example,dc=com
+ftProps: suffix:dc=example,dc=com
+ftProps: superadmin.role:fortress-core-super-admin
+ftProps: temporal.validator.0:org.apache.directory.fortress.core.util.time.Dat
+ e
+ftProps: temporal.validator.1:org.apache.directory.fortress.core.util.time.Loc
+ kDate
+ftProps: temporal.validator.2:org.apache.directory.fortress.core.util.time.Tim
+ eout
+ftProps: temporal.validator.3:org.apache.directory.fortress.core.util.time.Clo
+ ckTime
+ftProps: temporal.validator.4:org.apache.directory.fortress.core.util.time.Day
+ftProps: temporal.validator.5:org.apache.directory.fortress.core.util.time.Use
+ rRoleConstraint
+ftProps: temporal.validator.dsd:org.apache.directory.fortress.core.impl.DSDChe
+ cker
+ftProps: uidNumber:1000
+ftProps: user.objectclass:inetOrgPerson
+ftProps: user.root:ou=People,dc=example,dc=com
+ftProps: user.session.props.enabled:false
+ftProps: userou.root:ou=OS-U,ou=ARBAC,dc=example,dc=com
+objectClass: top
+objectClass: ftProperties
+objectClass: device
+
+# RBAC, example.com
+dn: ou=RBAC,dc=example,dc=com
+ou: RBAC
+objectclass: top
+objectclass: organizationalUnit
+description: Fortress RBAC Policies
+
+# deassign, org.apache.directory.fortress.core.impl.GroupMgrImpl, AdminPerms, A
+ RBAC, example.com
+dn: ftOpNm=deassign,ftObjNm=org.apache.directory.fortress.core.impl.GroupMgrIm
+ pl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftRoles: fortress-web-user-admin
+ftId: 9fd0d0ff-cea2-4138-9913-ef82d91132ef
+cn: org.apache.directory.fortress.core.impl.GroupMgrImpl.deassign
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.GroupMgrImpl.deassign
+ftObjNm: org.apache.directory.fortress.core.impl.GroupMgrImpl
+ftOpNm: deassign
+
+# addPermission, org.apache.directory.fortress.core.impl.AdminMgrImpl, AdminPer
+ ms, ARBAC, example.com
+dn: ftOpNm=addPermission,ftObjNm=org.apache.directory.fortress.core.impl.Admin
+ MgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 9626f1ec-16af-4101-9851-9ab7aa64e695
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.addPermission
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.addPermission
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: addPermission
+
+# View, view-customer-name, AdminPerms, ARBAC, example.com
+dn: ftOpNm=View,ftObjNm=view-customer-name,ou=AdminPerms,ou=ARBAC,dc=example,d
+ c=com
+ftRoles: Admin
+ftId: 56952073-1906-4e87-8fb1-778fa2ccdc99
+ftModCode: AdminMgrImpl.addPermission
+ftModifier: 9bf9d8e1-206c-4b8d-9cba-34ddf6a8d99a
+ftModId: 361761fc-e23a-4112-8a85-c9d6429ceb68
+cn: view-customer-name.View
+objectClass: top
+objectClass: ftProperties
+objectClass: ftOperation
+objectClass: ftMods
+objectClass: organizationalRole
+ftPermName: view-customer-name.View
+description: Archemy Admins Operation Name for View Customer Name Permission O
+ bject
+ftObjNm: view-customer-name
+ftOpNm: View
+
+# addPermObj, org.apache.directory.fortress.core.impl.AdminMgrImpl, AdminPerms,
+  ARBAC, example.com
+dn: ftOpNm=addPermObj,ftObjNm=org.apache.directory.fortress.core.impl.AdminMgr
+ Impl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: ddcbb38a-de29-4be3-8695-c39ba7a3115e
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.addPermObj
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.addPermObj
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: addPermObj
+
+# find, org.apache.directory.fortress.core.impl.GroupMgrImpl, AdminPerms, ARBAC
+ , example.com
+dn: ftOpNm=find,ftObjNm=org.apache.directory.fortress.core.impl.GroupMgrImpl,o
+ u=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftRoles: fortress-web-user-admin
+ftId: af8da293-afcc-4bd1-8c7b-9a65a88a78f9
+cn: org.apache.directory.fortress.core.impl.GroupMgrImpl.find
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.GroupMgrImpl.find
+ftObjNm: org.apache.directory.fortress.core.impl.GroupMgrImpl
+ftOpNm: find
+
+# updatePermObj, org.apache.directory.fortress.core.impl.AdminMgrImpl, AdminPer
+ ms, ARBAC, example.com
+dn: ftOpNm=updatePermObj,ftObjNm=org.apache.directory.fortress.core.impl.Admin
+ MgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: c5f3c7d9-1e17-4181-b76e-36d202a94b58
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.updatePermObj
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.updatePermObj
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: updatePermObj
+
+# grantPermissionUser, org.apache.directory.fortress.core.impl.AdminMgrImpl, Ad
+ minPerms, ARBAC, example.com
+dn: ftOpNm=grantPermissionUser,ftObjNm=org.apache.directory.fortress.core.impl
+ .AdminMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 236704a5-725f-4636-8eb8-247493b0424a
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.grantPermissionUser
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.grantPermissi
+ onUser
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: grantPermissionUser
+
+# search, org.apache.directory.fortress.core.impl.PwPolicyMgrImpl, AdminPerms, 
+ ARBAC, example.com
+dn: ftOpNm=search,ftObjNm=org.apache.directory.fortress.core.impl.PwPolicyMgrI
+ mpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: b018ad3f-75fe-4d7e-bc9a-a511074f6b3b
+cn: org.apache.directory.fortress.core.impl.PwPolicyMgrImpl.search
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.PwPolicyMgrImpl.search
+ftObjNm: org.apache.directory.fortress.core.impl.PwPolicyMgrImpl
+ftOpNm: search
+
+# org.apache.directory.fortress.core.impl.ReviewMgrImpl, AdminPerms, ARBAC, exa
+ mple.com
+dn: ftObjNm=org.apache.directory.fortress.core.impl.ReviewMgrImpl,ou=AdminPerm
+ s,ou=ARBAC,dc=example,dc=com
+ou: default
+ftId: b149fc22-8d73-482d-8d7b-0a1a7fd7af84
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftObject
+objectClass: organizationalUnit
+ftType: ARBAC
+description: RBAC review policies
+ftObjNm: org.apache.directory.fortress.core.impl.ReviewMgrImpl
+
+# view-customer-name, AdminPerms, ARBAC, example.com
+dn: ftObjNm=view-customer-name,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ou: default
+ftId: 1881c908-8fc5-4c3c-9e63-c89d010ba2b5
+ftModCode: AdminMgrImpl.updatePermObj
+ftModifier: 9bf9d8e1-206c-4b8d-9cba-34ddf6a8d99a
+ftModId: 18fba76b-b15d-457c-b85c-ecd1d0dc2f5e
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftObject
+objectClass: organizationalUnit
+description: Archemy Admins Operation Name for View Customer Name Permission O
+ bject
+ftObjNm: view-customer-name
+
+# addAscendantOU, org.apache.directory.fortress.core.impl.DelAdminMgrImpl, Admi
+ nPerms, ARBAC, example.com
+dn: ftOpNm=addAscendantOU,ftObjNm=org.apache.directory.fortress.core.impl.DelA
+ dminMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 70598d58-e77d-48b6-85cb-efb32138354d
+cn: org.apache.directory.fortress.core.impl.DelAdminMgrImpl.addAscendantOU
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.DelAdminMgrImpl.addAscenda
+ ntOU
+ftObjNm: org.apache.directory.fortress.core.impl.DelAdminMgrImpl
+ftOpNm: addAscendantOU
+
+# deletePasswordPolicy, org.apache.directory.fortress.core.impl.PwPolicyMgrImpl
+ , AdminPerms, ARBAC, example.com
+dn: ftOpNm=deletePasswordPolicy,ftObjNm=org.apache.directory.fortress.core.imp
+ l.PwPolicyMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 7d8e479c-052b-439b-84eb-b03d4107eeeb
+cn: org.apache.directory.fortress.core.impl.PwPolicyMgrImpl.deletePasswordPoli
+ cy
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.PwPolicyMgrImpl.deletePass
+ wordPolicy
+ftObjNm: org.apache.directory.fortress.core.impl.PwPolicyMgrImpl
+ftOpNm: deletePasswordPolicy
+
+# org.apache.directory.fortress.core.impl.DelAdminMgrImpl, AdminPerms, ARBAC, e
+ xample.com
+dn: ftObjNm=org.apache.directory.fortress.core.impl.DelAdminMgrImpl,ou=AdminPe
+ rms,ou=ARBAC,dc=example,dc=com
+ou: default
+ftId: 0b7eff5b-2f10-4950-b1b2-d15e3c1f9077
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftObject
+objectClass: organizationalUnit
+ftType: ARBAC
+description: ARBAC02 admin policies
+ftObjNm: org.apache.directory.fortress.core.impl.DelAdminMgrImpl
+
+# findRoles, org.apache.directory.fortress.core.impl.DelReviewMgrImpl, AdminPer
+ ms, ARBAC, example.com
+dn: ftOpNm=findRoles,ftObjNm=org.apache.directory.fortress.core.impl.DelReview
+ MgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 99cb45f4-23bc-4f76-86ed-0e89cf0fa6c0
+cn: org.apache.directory.fortress.core.impl.DelReviewMgrImpl.findRoles
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.DelReviewMgrImpl.findRoles
+ftObjNm: org.apache.directory.fortress.core.impl.DelReviewMgrImpl
+ftOpNm: findRoles
+
+# manage-domains, AdminPerms, ARBAC, example.com
+dn: ftObjNm=manage-domains,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ou: default
+ftId: 41d42fc4-6812-4fc8-bdf5-5d487ea5920e
+ftModCode: AdminMgrImpl.addPermObj
+ftModifier: 9bf9d8e1-206c-4b8d-9cba-34ddf6a8d99a
+ftModId: 96f9173d-0a19-4683-ab63-ed34e55823d1
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftObject
+objectClass: organizationalUnit
+description: Archemy Manage Domains Permission Object for Admins
+ftObjNm: manage-domains
+
+# assignedRoles, org.apache.directory.fortress.core.impl.DelReviewMgrImpl, Admi
+ nPerms, ARBAC, example.com
+dn: ftOpNm=assignedRoles,ftObjNm=org.apache.directory.fortress.core.impl.DelRe
+ viewMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 83b3e2c2-3f52-4542-87b8-da67f4521238
+cn: org.apache.directory.fortress.core.impl.DelReviewMgrImpl.assignedRoles
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.DelReviewMgrImpl.assignedR
+ oles
+ftObjNm: org.apache.directory.fortress.core.impl.DelReviewMgrImpl
+ftOpNm: assignedRoles
+
+# enableRoleConstraint, org.apache.directory.fortress.core.impl.AdminMgrImpl, A
+ dminPerms, ARBAC, example.com
+dn: ftOpNm=enableRoleConstraint,ftObjNm=org.apache.directory.fortress.core.imp
+ l.AdminMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 8e02eadd-a6b8-4f55-8092-e05079825305
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.enableRoleConstraint
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.enableRoleCon
+ straint
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: enableRoleConstraint
+
+# findAnyPermissions, org.apache.directory.fortress.core.impl.ReviewMgrImpl, Ad
+ minPerms, ARBAC, example.com
+dn: ftOpNm=findAnyPermissions,ftObjNm=org.apache.directory.fortress.core.impl.
+ ReviewMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: be764a71-55d2-4cf9-8652-d42e479b92a5
+cn: org.apache.directory.fortress.core.impl.ReviewMgrImpl.findAnyPermissions
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.ReviewMgrImpl.findAnyPermi
+ ssions
+ftObjNm: org.apache.directory.fortress.core.impl.ReviewMgrImpl
+ftOpNm: findAnyPermissions
+
+# resetPassword, org.apache.directory.fortress.core.impl.AdminMgrImpl, AdminPer
+ ms, ARBAC, example.com
+dn: ftOpNm=resetPassword,ftObjNm=org.apache.directory.fortress.core.impl.Admin
+ MgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftRoles: fortress-web-user-admin
+ftId: 64c9398b-9d0f-4402-9f73-ea3a65c87002
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.resetPassword
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.resetPassword
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: resetPassword
+
+# userPermissions, org.apache.directory.fortress.core.impl.ReviewMgrImpl, Admin
+ Perms, ARBAC, example.com
+dn: ftOpNm=userPermissions,ftObjNm=org.apache.directory.fortress.core.impl.Rev
+ iewMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftRoles: fortress-web-user-admin
+ftId: c03d4bba-1819-414c-84af-9b6e5ba1acb0
+cn: org.apache.directory.fortress.core.impl.ReviewMgrImpl.userPermissions
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.ReviewMgrImpl.userPermissi
+ ons
+ftObjNm: org.apache.directory.fortress.core.impl.ReviewMgrImpl
+ftOpNm: userPermissions
+
+# updateRole, org.apache.directory.fortress.core.impl.AdminMgrImpl, AdminPerms,
+  ARBAC, example.com
+dn: ftOpNm=updateRole,ftObjNm=org.apache.directory.fortress.core.impl.AdminMgr
+ Impl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 5285308f-6593-4a68-8391-80d08a4243ce
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.updateRole
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.updateRole
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: updateRole
+
+# fortress-web-super-user, Roles, RBAC, example.com
+dn: cn=fortress-web-super-user,ou=Roles,ou=RBAC,dc=example,dc=com
+roleOccupant: uid=test,ou=People,dc=example,dc=com
+ftId: ebac2f39-aa6e-440c-841f-8b32ed96b14d
+ftCstr: fortress-web-super-user$0$$$$$$$
+ftParents: ROLE_ADMINOBJS
+ftParents: ROLE_ADMINPERMS
+ftParents: ROLE_ADMINROLES
+ftParents: ROLE_DSDS
+ftParents: ROLE_GROUPS
+ftParents: ROLE_PERMOBJS
+ftParents: ROLE_PERMOUS
+ftParents: ROLE_PERMS
+ftParents: ROLE_ROLES
+ftParents: ROLE_SSDS
+ftParents: ROLE_USEROUS
+ftParents: ROLE_USERS
+cn: fortress-web-super-user
+objectClass: top
+objectClass: ftRls
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: organizationalRole
+description: Role to access Fortress Web pages and funtions
+ftRoleName: fortress-web-super-user
+
+# readPermAttributeSet, org.apache.directory.fortress.core.impl.ReviewMgrImpl, 
+ AdminPerms, ARBAC, example.com
+dn: ftOpNm=readPermAttributeSet,ftObjNm=org.apache.directory.fortress.core.imp
+ l.ReviewMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 05150476-80c4-418d-b87a-990110a2b67b
+cn: org.apache.directory.fortress.core.impl.ReviewMgrImpl.readPermAttributeSet
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.ReviewMgrImpl.readPermAttr
+ ibuteSet
+ftObjNm: org.apache.directory.fortress.core.impl.ReviewMgrImpl
+ftOpNm: readPermAttributeSet
+
+# assignedUsers, org.apache.directory.fortress.core.impl.DelReviewMgrImpl, Admi
+ nPerms, ARBAC, example.com
+dn: ftOpNm=assignedUsers,ftObjNm=org.apache.directory.fortress.core.impl.DelRe
+ viewMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 91a23ef1-df8b-48e4-bca4-bf5ee9063988
+cn: org.apache.directory.fortress.core.impl.DelReviewMgrImpl.assignedUsers
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.DelReviewMgrImpl.assignedU
+ sers
+ftObjNm: org.apache.directory.fortress.core.impl.DelReviewMgrImpl
+ftOpNm: assignedUsers
+
+# DEFAULT, Config, example.com
+dn: cn=DEFAULT,ou=Config,dc=example,dc=com
+cn: DEFAULT
+ftProps: adminperm.root:ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftProps: adminrole.root:ou=AdminRoles,ou=ARBAC,dc=example,dc=com
+ftProps: attr.delimiter:$
+ftProps: audit.root:${audits.dn}
+ftProps: authn.type:default
+ftProps: clientside.sorting:true
+ftProps: config.realm:DEFAULT
+ftProps: field.length:130
+ftProps: gidNumber:5000
+ftProps: group.objectclass:configGroup
+ftProps: group.properties:configParameter
+ftProps: group.protocol:configProtocol
+ftProps: group.root:ou=Groups,dc=example,dc=com
+ftProps: ldap.filter.10:=
+ftProps: ldap.filter.11:>
+ftProps: ldap.filter.12:\\
+ftProps: ldap.filter.13:|
+ftProps: ldap.filter.14:~
+ftProps: ldap.filter.15:~
+ftProps: ldap.filter.1:!
+ftProps: ldap.filter.2:%
+ftProps: ldap.filter.3:&
+ftProps: ldap.filter.4:(
+ftProps: ldap.filter.5:)
+ftProps: ldap.filter.6:*
+ftProps: ldap.filter.7:+
+ftProps: ldap.filter.8:-
+ftProps: ldap.filter.9:/
+ftProps: ldap.filter.size:15
+ftProps: ldap.sub.10:3c
+ftProps: ldap.sub.11:3d
+ftProps: ldap.sub.12:3e
+ftProps: ldap.sub.13:5c
+ftProps: ldap.sub.14:7c
+ftProps: ldap.sub.15:7e
+ftProps: ldap.sub.1:21
+ftProps: ldap.sub.2:25
+ftProps: ldap.sub.3:2maxUserConn6
+ftProps: ldap.sub.4:28
+ftProps: ldap.sub.5:29
+ftProps: ldap.sub.6:2a
+ftProps: ldap.sub.7:2b
+ftProps: ldap.sub.8:2d
+ftProps: ldap.sub.9:2f
+ftProps: perm.root:ou=Permissions,ou=RBAC,dc=example,dc=com
+ftProps: permou.root:ou=OS-P,ou=ARBAC,dc=example,dc=com
+ftProps: pwpolicy.root:ou=Policies,dc=example,dc=com
+ftProps: rfc2307:false
+ftProps: role.occupants:${role.occupants}
+ftProps: role.root:ou=Roles,ou=RBAC,dc=example,dc=com
+ftProps: sdconstraint.root:ou=Constraints,ou=RBAC,dc=example,dc=com
+ftProps: suffix:dc=example,dc=com
+ftProps: superadmin.role:fortress-core-super-admin
+ftProps: temporal.validator.0:org.apache.directory.fortress.core.util.time.Dat
+ e
+ftProps: temporal.validator.1:org.apache.directory.fortress.core.util.time.Loc
+ kDate
+ftProps: temporal.validator.2:org.apache.directory.fortress.core.util.time.Tim
+ eout
+ftProps: temporal.validator.3:org.apache.directory.fortress.core.util.time.Clo
+ ckTime
+ftProps: temporal.validator.4:org.apache.directory.fortress.core.util.time.Day
+ftProps: temporal.validator.5:org.apache.directory.fortress.core.util.time.Use
+ rRoleConstraint
+ftProps: temporal.validator.dsd:org.apache.directory.fortress.core.impl.DSDChe
+ cker
+ftProps: uidNumber:1000
+ftProps: user.objectclass:inetOrgPerson
+ftProps: user.root:ou=People,dc=example,dc=com
+ftProps: user.session.props.enabled:false
+ftProps: userou.root:ou=OS-U,ou=ARBAC,dc=example,dc=com
+objectClass: top
+objectClass: ftProperties
+objectClass: device
+
+# sessionAdminRoles, org.apache.directory.fortress.core.impl.DelAccessMgrImpl, 
+ AdminPerms, ARBAC, example.com
+dn: ftOpNm=sessionAdminRoles,ftObjNm=org.apache.directory.fortress.core.impl.D
+ elAccessMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 5c835c02-2c32-4913-9ec8-9d0330fb9da7
+cn: org.apache.directory.fortress.core.impl.DelAccessMgrImpl.sessionAdminRoles
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.DelAccessMgrImpl.sessionAd
+ minRoles
+ftObjNm: org.apache.directory.fortress.core.impl.DelAccessMgrImpl
+ftOpNm: sessionAdminRoles
+
+# test1, People, example.com
+dn: uid=test1,ou=People,dc=example,dc=com
+ftProps: initAttrArrays:
+ftARC: fortress-web-user-admin$0$0000$0000$none$none$none$none$all$U:DEV0$P:AP
+ P0$R:[:]
+ou: demousrs1
+ftId: 1b63482d-888a-497f-b142-0ec190e4b059
+ftARA: fortress-web-user-admin
+ftRA: ROLE_USERS
+ftCstr: test1$0$0000$0000$20090101$20990101$none$none$1234567
+ftRC: ROLE_USERS$0$0000$0000$none$none$none$none$all
+displayName: test1
+sn: user
+cn: test1
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: person
+objectClass: organizationalPerson
+objectClass: ftUserAttrs
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: extensibleObject
+description: Fortress Web Demo User1
+userPassword:: e1NTSEF9eDQxcG41SVdvcThrcXFIMkMyRGw2SE0ycVRjb2FDSVRUdDVaVXc9PQ=
+ =
+uid: test1
+
+# org.apache.directory.fortress.core.impl.GroupMgrImpl, AdminPerms, ARBAC, exam
+ ple.com
+dn: ftObjNm=org.apache.directory.fortress.core.impl.GroupMgrImpl,ou=AdminPerms
+ ,ou=ARBAC,dc=example,dc=com
+ou: default
+ftId: 15d5b996-302e-4862-a551-d1f03ed46d1c
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftObject
+objectClass: organizationalUnit
+ftType: ARBAC
+description: LDAP Group admin policies
+ftObjNm: org.apache.directory.fortress.core.impl.GroupMgrImpl
+
+# readOU, org.apache.directory.fortress.core.impl.DelReviewMgrImpl, AdminPerms,
+  ARBAC, example.com
+dn: ftOpNm=readOU,ftObjNm=org.apache.directory.fortress.core.impl.DelReviewMgr
+ Impl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 8c46b7a4-b875-4ec3-860d-5ab8cc9300e2
+cn: org.apache.directory.fortress.core.impl.DelReviewMgrImpl.readOU
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.DelReviewMgrImpl.readOU
+ftObjNm: org.apache.directory.fortress.core.impl.DelReviewMgrImpl
+ftOpNm: readOU
+
+# searchBinds, org.apache.directory.fortress.core.impl.AuditMgrImpl, AdminPerms
+ , ARBAC, example.com
+dn: ftOpNm=searchBinds,ftObjNm=org.apache.directory.fortress.core.impl.AuditMg
+ rImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftRoles: fortress-web-audit-admin
+ftId: b658968f-a825-4087-83f9-682a13f935aa
+cn: org.apache.directory.fortress.core.impl.AuditMgrImpl.searchBinds
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AuditMgrImpl.searchBinds
+ftObjNm: org.apache.directory.fortress.core.impl.AuditMgrImpl
+ftOpNm: searchBinds
+
+# demousrs1, OS-U, ARBAC, example.com
+dn: ou=demousrs1,ou=OS-U,ou=ARBAC,dc=example,dc=com
+ou: demousrs1
+ftId: b30f7275-20ab-447b-a34d-7c327bdbd0d9
+objectClass: top
+objectClass: ftMods
+objectClass: ftOrgUnit
+objectClass: organizationalUnit
+description: Test User Org 1 for Fortress Web User
+
+# org.apache.directory.fortress.core.impl.PwPolicyMgrImpl, AdminPerms, ARBAC, e
+ xample.com
+dn: ftObjNm=org.apache.directory.fortress.core.impl.PwPolicyMgrImpl,ou=AdminPe
+ rms,ou=ARBAC,dc=example,dc=com
+ou: default
+ftId: 89be11e1-0354-4ff7-9e21-ae45ad0b19c5
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftObject
+objectClass: organizationalUnit
+ftType: ARBAC
+description: Password policies
+ftObjNm: org.apache.directory.fortress.core.impl.PwPolicyMgrImpl
+
+# addPermissionAttributeToSet, org.apache.directory.fortress.core.impl.AdminMgr
+ Impl, AdminPerms, ARBAC, example.com
+dn: ftOpNm=addPermissionAttributeToSet,ftObjNm=org.apache.directory.fortress.c
+ ore.impl.AdminMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: d5318b78-7c28-4cff-8050-0e0db44e024d
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.addPermissionAttribut
+ eToSet
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.addPermission
+ AttributeToSet
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: addPermissionAttributeToSet
+
+# ROLE_ADMINOBJS, Roles, RBAC, example.com
+dn: cn=ROLE_ADMINOBJS,ou=Roles,ou=RBAC,dc=example,dc=com
+cn: ROLE_ADMINOBJS
+ftId: 82b37e18-5fad-423f-8514-bbd3c681aed0
+objectClass: top
+objectClass: ftRls
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: organizationalRole
+ftCstr: ROLE_ADMINOBJS$0$$$$$$$
+description: Grants Admin Permission Object page access in Fortress Web
+ftRoleName: ROLE_ADMINOBJS
+
+# test2, People, example.com
+dn: uid=test2,ou=People,dc=example,dc=com
+ftProps: initAttrArrays:
+ftARC: fortress-web-audit-admin$0$0000$0000$none$none$none$none$all$U:DEV0$P:A
+ PP0$R:[:]
+ou: demousrs1
+ftId: d124d599-7fcf-4027-981d-d08f09c00cf9
+ftARA: fortress-web-audit-admin
+ftRA: ROLE_AUDITOR
+ftCstr: test2$0$0000$0000$20090101$20990101$none$none$1234567
+ftRC: ROLE_AUDITOR$0$0000$0000$none$none$none$none$all
+displayName: test2
+sn: user
+cn: test2
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: person
+objectClass: organizationalPerson
+objectClass: ftUserAttrs
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: extensibleObject
+description: Fortress Web Demo User2
+userPassword:: e1NTSEF9R2FtL2hjR3JtTWpSZzRMZzNTSENIbVFsbkJsdUZzbjBqR1RzRVE9PQ=
+ =
+uid: test2
+
+# Groups, example.com
+dn: ou=Groups,dc=example,dc=com
+ou: Groups
+objectclass: top
+objectclass: organizationalUnit
+description: LDAP Groups
+
+# deleteRole, org.apache.directory.fortress.core.impl.DelAdminMgrImpl, AdminPer
+ ms, ARBAC, example.com
+dn: ftOpNm=deleteRole,ftObjNm=org.apache.directory.fortress.core.impl.DelAdmin
+ MgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 9a4350dc-51e2-407a-bdef-e4fd4c13e1d1
+cn: org.apache.directory.fortress.core.impl.DelAdminMgrImpl.deleteRole
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.DelAdminMgrImpl.deleteRole
+ftObjNm: org.apache.directory.fortress.core.impl.DelAdminMgrImpl
+ftOpNm: deleteRole
+
+# setDsdSetCardinality, org.apache.directory.fortress.core.impl.AdminMgrImpl, A
+ dminPerms, ARBAC, example.com
+dn: ftOpNm=setDsdSetCardinality,ftObjNm=org.apache.directory.fortress.core.imp
+ l.AdminMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 3e5b3767-d051-4b49-b281-ad0ea0df322d
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.setDsdSetCardinality
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.setDsdSetCard
+ inality
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: setDsdSetCardinality
+
+# ROLE_AUDIT_MODS, Roles, RBAC, example.com
+dn: cn=ROLE_AUDIT_MODS,ou=Roles,ou=RBAC,dc=example,dc=com
+cn: ROLE_AUDIT_MODS
+ftId: dc41e631-dd24-4777-9368-58962e9b317f
+objectClass: top
+objectClass: ftRls
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: organizationalRole
+ftCstr: ROLE_AUDIT_MODS$0$$$$$$$
+description: Grants Audit Modification page access in Fortress Web
+ftRoleName: ROLE_AUDIT_MODS
+
+# delete, org.apache.directory.fortress.core.impl.PwPolicyMgrImpl, AdminPerms, 
+ ARBAC, example.com
+dn: ftOpNm=delete,ftObjNm=org.apache.directory.fortress.core.impl.PwPolicyMgrI
+ mpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: fe33c699-06bf-47e9-bbf9-dfb9fe5f5e9f
+cn: org.apache.directory.fortress.core.impl.PwPolicyMgrImpl.delete
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.PwPolicyMgrImpl.delete
+ftObjNm: org.apache.directory.fortress.core.impl.PwPolicyMgrImpl
+ftOpNm: delete
+
+# deleteSsdSet, org.apache.directory.fortress.core.impl.AdminMgrImpl, AdminPerm
+ s, ARBAC, example.com
+dn: ftOpNm=deleteSsdSet,ftObjNm=org.apache.directory.fortress.core.impl.AdminM
+ grImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 20054ee3-7ac1-4dbb-890b-6fd64eb3b1a2
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.deleteSsdSet
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.deleteSsdSet
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: deleteSsdSet
+
+# findUsers, org.apache.directory.fortress.core.impl.ReviewMgrImpl, AdminPerms,
+  ARBAC, example.com
+dn: ftOpNm=findUsers,ftObjNm=org.apache.directory.fortress.core.impl.ReviewMgr
+ Impl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftRoles: fortress-web-audit-admin
+ftRoles: fortress-web-user-admin
+ftId: dc098cc3-d05d-4c2c-93d6-95e69aacd240
+cn: org.apache.directory.fortress.core.impl.ReviewMgrImpl.findUsers
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.ReviewMgrImpl.findUsers
+ftObjNm: org.apache.directory.fortress.core.impl.ReviewMgrImpl
+ftOpNm: findUsers
+
+# NormalUser, Roles, RBAC, example.com
+dn: cn=NormalUser,ou=Roles,ou=RBAC,dc=example,dc=com
+ftId: e0a85f9a-4035-432d-8c82-d174b8aa71d8
+ftModCode: AdminMgrImpl.updateRole
+ftModifier: 9bf9d8e1-206c-4b8d-9cba-34ddf6a8d99a
+ftCstr: NormalUser$0$$$$$$$
+ftModId: e95d1c7f-c386-4134-a274-5597c5360df5
+cn: NormalUser
+objectClass: top
+objectClass: ftRls
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: organizationalRole
+description: Archemy Normal User Roles
+ftRoleName: NormalUser
+
+# update, org.apache.directory.fortress.core.impl.GroupMgrImpl, AdminPerms, ARB
+ AC, example.com
+dn: ftOpNm=update,ftObjNm=org.apache.directory.fortress.core.impl.GroupMgrImpl
+ ,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftRoles: fortress-web-user-admin
+ftId: 7922c239-1460-4d1a-a259-ebc20df1af9e
+cn: org.apache.directory.fortress.core.impl.GroupMgrImpl.update
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.GroupMgrImpl.update
+ftObjNm: org.apache.directory.fortress.core.impl.GroupMgrImpl
+ftOpNm: update
+
+# ROLE_PERMS, Roles, RBAC, example.com
+dn: cn=ROLE_PERMS,ou=Roles,ou=RBAC,dc=example,dc=com
+cn: ROLE_PERMS
+ftId: f9fc3c40-a212-4704-9e5f-7c27dba68318
+objectClass: top
+objectClass: ftRls
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: organizationalRole
+ftCstr: ROLE_PERMS$0$$$$$$$
+description: Grants Perm page access in Fortress Web
+ftRoleName: ROLE_PERMS
+
+# updatePermissionAttributeInSet, org.apache.directory.fortress.core.impl.Admin
+ MgrImpl, AdminPerms, ARBAC, example.com
+dn: ftOpNm=updatePermissionAttributeInSet,ftObjNm=org.apache.directory.fortres
+ s.core.impl.AdminMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: dbc771c2-7cb8-4192-85f0-a89ba6c59a5a
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.updatePermissionAttri
+ buteInSet
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.updatePermiss
+ ionAttributeInSet
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: updatePermissionAttributeInSet
+
+# authorizedPermissionUsers, org.apache.directory.fortress.core.impl.ReviewMgrI
+ mpl, AdminPerms, ARBAC, example.com
+dn: ftOpNm=authorizedPermissionUsers,ftObjNm=org.apache.directory.fortress.cor
+ e.impl.ReviewMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: f6330d4a-d602-4898-96ed-57c703a5c94e
+cn: org.apache.directory.fortress.core.impl.ReviewMgrImpl.authorizedPermission
+ Users
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.ReviewMgrImpl.authorizedPe
+ rmissionUsers
+ftObjNm: org.apache.directory.fortress.core.impl.ReviewMgrImpl
+ftOpNm: authorizedPermissionUsers
+
+# People, example.com
+dn: ou=People,dc=example,dc=com
+ou: People
+objectclass: top
+objectclass: organizationalUnit
+description: Fortress People
+
+# authorizedRoles, org.apache.directory.fortress.core.impl.AccessMgrImpl, Admin
+ Perms, ARBAC, example.com
+dn: ftOpNm=authorizedRoles,ftObjNm=org.apache.directory.fortress.core.impl.Acc
+ essMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: ada320dc-947c-4f55-a899-2b2563821e8b
+cn: org.apache.directory.fortress.core.impl.AccessMgrImpl.authorizedRoles
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AccessMgrImpl.authorizedRo
+ les
+ftObjNm: org.apache.directory.fortress.core.impl.AccessMgrImpl
+ftOpNm: authorizedRoles
+
+# ROLE_SSDS, Roles, RBAC, example.com
+dn: cn=ROLE_SSDS,ou=Roles,ou=RBAC,dc=example,dc=com
+cn: ROLE_SSDS
+ftId: 103e8b32-6807-4c5a-9237-0df2158b8d79
+objectClass: top
+objectClass: ftRls
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: organizationalRole
+ftCstr: ROLE_SSDS$0$$$$$$$
+description: Grants Static SoD page access in Fortress Web
+ftRoleName: ROLE_SSDS
+
+# test3, People, example.com
+dn: uid=test3,ou=People,dc=example,dc=com
+ftProps: initAttrArrays:
+ftARC: fortress-core-super-admin$0$0000$0000$none$none$none$none$all$U:DEV0$P:
+ APP0$R:[:]
+ou: demousrs1
+ftId: 066042dc-fb27-4609-afca-5ec9f6c9e77d
+ftARA: fortress-core-super-admin
+ftCstr: test3$0$0000$0000$20090101$20990101$none$none$1234567
+displayName: test3
+sn: user
+cn: test3
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: person
+objectClass: organizationalPerson
+objectClass: ftUserAttrs
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: extensibleObject
+description: Fortress Web Group Demo User2
+userPassword:: e1NTSEF9S3RWR3JWRUdqWUltdGp6d2VxZWpPWHMwS0d6cnhieHlJMjlaSGc9PQ=
+ =
+uid: test3
+
+# org.apache.directory.fortress.core.impl.AccessMgrImpl, AdminPerms, ARBAC, exa
+ mple.com
+dn: ftObjNm=org.apache.directory.fortress.core.impl.AccessMgrImpl,ou=AdminPerm
+ s,ou=ARBAC,dc=example,dc=com
+ou: default
+ftId: 5e7820b9-e187-483e-978f-405e845fc477
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftObject
+objectClass: organizationalUnit
+ftType: ARBAC
+description: Access Manager Policies
+ftObjNm: org.apache.directory.fortress.core.impl.AccessMgrImpl
+
+# searchUserSessions, org.apache.directory.fortress.core.impl.AuditMgrImpl, Adm
+ inPerms, ARBAC, example.com
+dn: ftOpNm=searchUserSessions,ftObjNm=org.apache.directory.fortress.core.impl.
+ AuditMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftRoles: fortress-web-audit-admin
+ftId: 0a3de91a-6709-471a-b26e-488c48686fca
+cn: org.apache.directory.fortress.core.impl.AuditMgrImpl.searchUserSessions
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AuditMgrImpl.searchUserSes
+ sions
+ftObjNm: org.apache.directory.fortress.core.impl.AuditMgrImpl
+ftOpNm: searchUserSessions
+
+# ssdRoleSetRoles, org.apache.directory.fortress.core.impl.ReviewMgrImpl, Admin
+ Perms, ARBAC, example.com
+dn: ftOpNm=ssdRoleSetRoles,ftObjNm=org.apache.directory.fortress.core.impl.Rev
+ iewMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: d8d506c8-9b18-4ed2-be8a-1adb7b47dfb7
+cn: org.apache.directory.fortress.core.impl.ReviewMgrImpl.ssdRoleSetRoles
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.ReviewMgrImpl.ssdRoleSetRo
+ les
+ftObjNm: org.apache.directory.fortress.core.impl.ReviewMgrImpl
+ftOpNm: ssdRoleSetRoles
+
+# customer-info, AdminPerms, ARBAC, example.com
+dn: ftObjNm=customer-info,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ou: default
+ftId: 46a3b234-7147-4558-86d3-ee48de67f41e
+ftModCode: AdminMgrImpl.updatePermObj
+ftModifier: 9bf9d8e1-206c-4b8d-9cba-34ddf6a8d99a
+ftModId: 18fba76b-b15d-457c-b85c-ecd1d0dc2f5e
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftObject
+objectClass: organizationalUnit
+description: Archemy Customer Information Permission Object for Admins
+ftObjNm: customer-info
+
+# manage-areas, AdminPerms, ARBAC, example.com
+dn: ftObjNm=manage-areas,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ou: default
+ftId: 3d23fb1a-106e-4d3f-acaf-5a4fb07618b5
+ftModCode: AdminMgrImpl.addPermObj
+ftModifier: 9bf9d8e1-206c-4b8d-9cba-34ddf6a8d99a
+ftModId: 96f9173d-0a19-4683-ab63-ed34e55823d1
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftObject
+objectClass: organizationalUnit
+description: Archemy Manage Areas Permission Object for Admins
+ftObjNm: manage-areas
+
+# ROLE_ROLES, Roles, RBAC, example.com
+dn: cn=ROLE_ROLES,ou=Roles,ou=RBAC,dc=example,dc=com
+cn: ROLE_ROLES
+ftId: abfd3800-1c33-4a69-94fe-156729fddddd
+objectClass: top
+objectClass: ftRls
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: organizationalRole
+ftCstr: ROLE_ROLES$0$$$$$$$
+description: Grants Role page access in Fortress Web
+ftRoleName: ROLE_ROLES
+
+# add-catalog, searchoraddcatalog, AdminPerms, ARBAC, example.com
+dn: ftOpNm=add-catalog,ftObjNm=searchoraddcatalog,ou=AdminPerms,ou=ARBAC,dc=ex
+ ample,dc=com
+ftRoles: Admin
+ftId: eda2fee8-0d64-4667-8e52-aa80bfeb05e7
+ftModCode: AdminMgrImpl.addPermission
+ftModifier: 9bf9d8e1-206c-4b8d-9cba-34ddf6a8d99a
+ftModId: 361761fc-e23a-4112-8a85-c9d6429ceb68
+cn: searchoraddcatalog.add-catalog
+objectClass: top
+objectClass: ftProperties
+objectClass: ftOperation
+objectClass: ftMods
+objectClass: organizationalRole
+ftPermName: searchoraddcatalog.add-catalog
+description: Archemy Admins Add Catalog Operation Name for Search and Add Cata
+ log Permission Object
+ftObjNm: searchoraddcatalog
+ftOpNm: add-catalog
+
+# ROLE_AUDIT_AUTHZS, Roles, RBAC, example.com
+dn: cn=ROLE_AUDIT_AUTHZS,ou=Roles,ou=RBAC,dc=example,dc=com
+cn: ROLE_AUDIT_AUTHZS
+ftId: d40cf0ba-f451-4498-94d6-bceee4c992ad
+objectClass: top
+objectClass: ftRls
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: organizationalRole
+ftCstr: ROLE_AUDIT_AUTHZS$0$$$$$$$
+description: Grants Audit Authorization page access in Fortress Web
+ftRoleName: ROLE_AUDIT_AUTHZS
+
+# example.com
+dn: dc=example,dc=com
+dc: example
+objectclass: domain
+objectclass: top
+
+# sessionRoles, org.apache.directory.fortress.core.impl.AccessMgrImpl, AdminPer
+ ms, ARBAC, example.com
+dn: ftOpNm=sessionRoles,ftObjNm=org.apache.directory.fortress.core.impl.Access
+ MgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 839907d3-f68c-4adf-972a-efe51f7151e8
+cn: org.apache.directory.fortress.core.impl.AccessMgrImpl.sessionRoles
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AccessMgrImpl.sessionRoles
+ftObjNm: org.apache.directory.fortress.core.impl.AccessMgrImpl
+ftOpNm: sessionRoles
+
+# View, manage-areas, AdminPerms, ARBAC, example.com
+dn: ftOpNm=View,ftObjNm=manage-areas,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: Admin
+ftId: 94529c36-9660-49e4-9bbf-889c3d03cc14
+ftModCode: AdminMgrImpl.addPermission
+ftModifier: 9bf9d8e1-206c-4b8d-9cba-34ddf6a8d99a
+ftModId: aed4c996-1970-4dda-acab-6b9b96241f7b
+cn: manage-areas.View
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: manage-areas.View
+description: Archemy Admin Operation Name for Manage Areas
+ftObjNm: manage-areas
+ftOpNm: View
+
+# org.apache.directory.fortress.core.impl.DelReviewMgrImpl, AdminPerms, ARBAC, 
+ example.com
+dn: ftObjNm=org.apache.directory.fortress.core.impl.DelReviewMgrImpl,ou=AdminP
+ erms,ou=ARBAC,dc=example,dc=com
+ou: default
+ftId: f10c3aa0-11ee-4bfc-b6ad-3f8158411a96
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftObject
+objectClass: organizationalUnit
+ftType: ARBAC
+description: ARBAC review policies
+ftObjNm: org.apache.directory.fortress.core.impl.DelReviewMgrImpl
+
+# dev0, OS-U, ARBAC, example.com
+dn: ou=dev0,ou=OS-U,ou=ARBAC,dc=example,dc=com
+ou: dev0
+ftId: ef0dbf3f-349d-4289-a562-765b238a28b6
+objectClass: top
+objectClass: ftMods
+objectClass: ftOrgUnit
+objectClass: organizationalUnit
+description: Default Fortress User OU
+
+# addUser, org.apache.directory.fortress.core.impl.AdminMgrImpl, AdminPerms, AR
+ BAC, example.com
+dn: ftOpNm=addUser,ftObjNm=org.apache.directory.fortress.core.impl.AdminMgrImp
+ l,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftRoles: fortress-web-user-admin
+ftId: 13bd2281-fef9-4fe2-a6aa-ce55e2189c2e
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.addUser
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.addUser
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: addUser
+
+# readPermObj, org.apache.directory.fortress.core.impl.ReviewMgrImpl, AdminPerm
+ s, ARBAC, example.com
+dn: ftOpNm=readPermObj,ftObjNm=org.apache.directory.fortress.core.impl.ReviewM
+ grImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 9b84a532-e944-4e6e-bfc7-bb024e6d8731
+cn: org.apache.directory.fortress.core.impl.ReviewMgrImpl.readPermObj
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.ReviewMgrImpl.readPermObj
+ftObjNm: org.apache.directory.fortress.core.impl.ReviewMgrImpl
+ftOpNm: readPermObj
+
+# rolePermissions, org.apache.directory.fortress.core.impl.ReviewMgrImpl, Admin
+ Perms, ARBAC, example.com
+dn: ftOpNm=rolePermissions,ftObjNm=org.apache.directory.fortress.core.impl.Rev
+ iewMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: ce7c60f1-026b-4d48-a7f1-b0593fa4f42f
+cn: org.apache.directory.fortress.core.impl.ReviewMgrImpl.rolePermissions
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.ReviewMgrImpl.rolePermissi
+ ons
+ftObjNm: org.apache.directory.fortress.core.impl.ReviewMgrImpl
+ftOpNm: rolePermissions
+
+# sa9884@nyu.edu, People, example.com
+dn: uid=sa9884@nyu.edu,ou=People,dc=example,dc=com
+ftProps: initAttrArrays:
+ftARC: Admin$0$$$$$$$
+ou: Archemy-Users
+ftId: 6ece08ee-4d5d-4dc8-bf7d-bba14889cfbc
+ftARA: Admin
+ftModCode: AdminMgrImpl.updateUser
+ftCstr: sa9884@nyu.edu$0$$$$$$$
+ftModifier: 9bf9d8e1-206c-4b8d-9cba-34ddf6a8d99a
+ftSystem: FALSE
+ftModId: 0d87f125-56aa-4d51-aa19-0d4f6a5c1812
+displayName: sa9884@nyu.edu
+sn: sa9884@nyu.edu
+cn: sa9884@nyu.edu
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: person
+objectClass: organizationalPerson
+objectClass: ftUserAttrs
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: extensibleObject
+userPassword:: e1NTSEF9T0IxUmszMzhYczBqT2gwcy9sWXAxMVpwbElwbUFIWjVXc3FJL0E9PQ=
+ =
+uid: sa9884@nyu.edu
+
+# searchOU, org.apache.directory.fortress.core.impl.DelReviewMgrImpl, AdminPerm
+ s, ARBAC, example.com
+dn: ftOpNm=searchOU,ftObjNm=org.apache.directory.fortress.core.impl.DelReviewM
+ grImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftRoles: fortress-web-user-admin
+ftId: 020c4d48-6b62-4d2b-be64-2cd2b2e95ca4
+cn: org.apache.directory.fortress.core.impl.DelReviewMgrImpl.searchOU
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.DelReviewMgrImpl.searchOU
+ftObjNm: org.apache.directory.fortress.core.impl.DelReviewMgrImpl
+ftOpNm: searchOU
+
+# Permissions, RBAC, example.com
+dn: ou=Permissions,ou=RBAC,dc=example,dc=com
+ou: Permissions
+objectclass: top
+objectclass: organizationalUnit
+description: Fortress Permissions
+
+# readRole, org.apache.directory.fortress.core.impl.ReviewMgrImpl, AdminPerms, 
+ ARBAC, example.com
+dn: ftOpNm=readRole,ftObjNm=org.apache.directory.fortress.core.impl.ReviewMgrI
+ mpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 84e06541-bd7b-4a3e-b677-7cdfad30e8c6
+cn: org.apache.directory.fortress.core.impl.ReviewMgrImpl.readRole
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.ReviewMgrImpl.readRole
+ftObjNm: org.apache.directory.fortress.core.impl.ReviewMgrImpl
+ftOpNm: readRole
+
+# dsdRoleSetCardinality, org.apache.directory.fortress.core.impl.ReviewMgrImpl,
+  AdminPerms, ARBAC, example.com
+dn: ftOpNm=dsdRoleSetCardinality,ftObjNm=org.apache.directory.fortress.core.im
+ pl.ReviewMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 9e0fa414-2dd5-4acd-8372-43b4efcb36ad
+cn: org.apache.directory.fortress.core.impl.ReviewMgrImpl.dsdRoleSetCardinalit
+ y
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.ReviewMgrImpl.dsdRoleSetCa
+ rdinality
+ftObjNm: org.apache.directory.fortress.core.impl.ReviewMgrImpl
+ftOpNm: dsdRoleSetCardinality
+
+# deleteInheritanceRole, org.apache.directory.fortress.core.impl.DelAdminMgrImp
+ l, AdminPerms, ARBAC, example.com
+dn: ftOpNm=deleteInheritanceRole,ftObjNm=org.apache.directory.fortress.core.im
+ pl.DelAdminMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: d0a3e479-cbb0-4f93-9b01-74ea9613a849
+cn: org.apache.directory.fortress.core.impl.DelAdminMgrImpl.deleteInheritanceR
+ ole
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.DelAdminMgrImpl.deleteInhe
+ ritanceRole
+ftObjNm: org.apache.directory.fortress.core.impl.DelAdminMgrImpl
+ftOpNm: deleteInheritanceRole
+
+# deleteOU, org.apache.directory.fortress.core.impl.DelAdminMgrImpl, AdminPerms
+ , ARBAC, example.com
+dn: ftOpNm=deleteOU,ftObjNm=org.apache.directory.fortress.core.impl.DelAdminMg
+ rImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: e1617e44-d166-4d13-b9cc-ed7e42fe1055
+cn: org.apache.directory.fortress.core.impl.DelAdminMgrImpl.deleteOU
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.DelAdminMgrImpl.deleteOU
+ftObjNm: org.apache.directory.fortress.core.impl.DelAdminMgrImpl
+ftOpNm: deleteOU
+
+# searchAdminMods, org.apache.directory.fortress.core.impl.AuditMgrImpl, AdminP
+ erms, ARBAC, example.com
+dn: ftOpNm=searchAdminMods,ftObjNm=org.apache.directory.fortress.core.impl.Aud
+ itMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftRoles: fortress-web-audit-admin
+ftId: 4feba826-9ab5-4815-abfe-306a1f9e5a7b
+cn: org.apache.directory.fortress.core.impl.AuditMgrImpl.searchAdminMods
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AuditMgrImpl.searchAdminMo
+ ds
+ftObjNm: org.apache.directory.fortress.core.impl.AuditMgrImpl
+ftOpNm: searchAdminMods
+
+# addRoleConstraint, org.apache.directory.fortress.core.impl.AdminMgrImpl, Admi
+ nPerms, ARBAC, example.com
+dn: ftOpNm=addRoleConstraint,ftObjNm=org.apache.directory.fortress.core.impl.A
+ dminMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 0bbe21f1-23ce-4beb-9469-c2db56fe703e
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.addRoleConstraint
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.addRoleConstr
+ aint
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: addRoleConstraint
+
+# revokePermission, org.apache.directory.fortress.core.impl.AdminMgrImpl, Admin
+ Perms, ARBAC, example.com
+dn: ftOpNm=revokePermission,ftObjNm=org.apache.directory.fortress.core.impl.Ad
+ minMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 1ada7851-d826-4fca-b33a-abab20433b0f
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.revokePermission
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.revokePermiss
+ ion
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: revokePermission
+
+# ROLE_PERMOUS, Roles, RBAC, example.com
+dn: cn=ROLE_PERMOUS,ou=Roles,ou=RBAC,dc=example,dc=com
+cn: ROLE_PERMOUS
+ftId: 409a389e-8048-4ef7-a859-8bc2ebe5c02e
+objectClass: top
+objectClass: ftRls
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: organizationalRole
+ftCstr: ROLE_PERMOUS$0$$$$$$$
+description: Grants Permission Organization page access in Fortress Web
+ftRoleName: ROLE_PERMOUS
+
+# ROLE_ADMINROLES, Roles, RBAC, example.com
+dn: cn=ROLE_ADMINROLES,ou=Roles,ou=RBAC,dc=example,dc=com
+cn: ROLE_ADMINROLES
+ftId: 86d643cf-01a5-49c7-9c41-4dc73b8716c0
+objectClass: top
+objectClass: ftRls
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: organizationalRole
+ftCstr: ROLE_ADMINROLES$0$$$$$$$
+description: Grants Admin Role page access in Fortress Web
+ftRoleName: ROLE_ADMINROLES
+
+# ROLE_AUDIT_BINDS, Roles, RBAC, example.com
+dn: cn=ROLE_AUDIT_BINDS,ou=Roles,ou=RBAC,dc=example,dc=com
+cn: ROLE_AUDIT_BINDS
+ftId: 45838983-7153-4a18-adff-c17c8fcc2538
+objectClass: top
+objectClass: ftRls
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: organizationalRole
+ftCstr: ROLE_AUDIT_BINDS$0$$$$$$$
+description: Grants Audit Bind page access in Fortress Web
+ftRoleName: ROLE_AUDIT_BINDS
+
+# fortress-web-group-admin-user, Roles, RBAC, example.com
+dn: cn=fortress-web-group-admin-user,ou=Roles,ou=RBAC,dc=example,dc=com
+roleOccupant: uid=test,ou=People,dc=example,dc=com
+ftId: 75ca2909-e85e-4274-a605-6d151b398962
+ftCstr: fortress-web-group-admin-user$0$$$$$$$
+ftParents: ROLE_AUDIT_AUTHZS
+ftParents: ROLE_AUDIT_BINDS
+ftParents: ROLE_AUDIT_MODS
+ftParents: ROLE_GROUPS
+ftParents: ROLE_POLICIES
+ftParents: ROLE_USERS
+cn: fortress-web-group-admin-user
+objectClass: top
+objectClass: ftRls
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: organizationalRole
+description: Access User, Group, Audit and PW Policy Pages
+ftRoleName: fortress-web-group-admin-user
+
+# setSsdSetCardinality, org.apache.directory.fortress.core.impl.AdminMgrImpl, A
+ dminPerms, ARBAC, example.com
+dn: ftOpNm=setSsdSetCardinality,ftObjNm=org.apache.directory.fortress.core.imp
+ l.AdminMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: fb757ee1-4b8b-4907-b7fb-a8128686793d
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.setSsdSetCardinality
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.setSsdSetCard
+ inality
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: setSsdSetCardinality
+
+# authorizedPermissionRoles, org.apache.directory.fortress.core.impl.ReviewMgrI
+ mpl, AdminPerms, ARBAC, example.com
+dn: ftOpNm=authorizedPermissionRoles,ftObjNm=org.apache.directory.fortress.cor
+ e.impl.ReviewMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 18344e3c-e7f3-4438-9d58-a8cbfdffdc40
+cn: org.apache.directory.fortress.core.impl.ReviewMgrImpl.authorizedPermission
+ Roles
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.ReviewMgrImpl.authorizedPe
+ rmissionRoles
+ftObjNm: org.apache.directory.fortress.core.impl.ReviewMgrImpl
+ftOpNm: authorizedPermissionRoles
+
+# register-kad-usage, Permissions, RBAC, example.com
+dn: ftObjNm=register-kad-usage,ou=Permissions,ou=RBAC,dc=example,dc=com
+ou: default
+ftId: 428647da-ab81-4a21-83d1-86744566841b
+ftModCode: AdminMgrImpl.updatePermObj
+ftModifier: 9bf9d8e1-206c-4b8d-9cba-34ddf6a8d99a
+ftModId: 0ed4dd0f-a83b-45d3-a148-12a0dd7c50b5
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftObject
+objectClass: organizationalUnit
+description: Archemy Register KAD Usage Permission Object for Normal Users
+ftObjNm: register-kad-usage
+
+# permissionUsers, org.apache.directory.fortress.core.impl.ReviewMgrImpl, Admin
+ Perms, ARBAC, example.com
+dn: ftOpNm=permissionUsers,ftObjNm=org.apache.directory.fortress.core.impl.Rev
+ iewMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: f72a1392-f6c7-4859-9f7d-c361f0bb1a5c
+cn: org.apache.directory.fortress.core.impl.ReviewMgrImpl.permissionUsers
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.ReviewMgrImpl.permissionUs
+ ers
+ftObjNm: org.apache.directory.fortress.core.impl.ReviewMgrImpl
+ftOpNm: permissionUsers
+
+# searchInvalidUsers, org.apache.directory.fortress.core.impl.AuditMgrImpl, Adm
+ inPerms, ARBAC, example.com
+dn: ftOpNm=searchInvalidUsers,ftObjNm=org.apache.directory.fortress.core.impl.
+ AuditMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftRoles: fortress-web-audit-admin
+ftId: 49782146-62ff-4112-bac9-3e65845e57f2
+cn: org.apache.directory.fortress.core.impl.AuditMgrImpl.searchInvalidUsers
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AuditMgrImpl.searchInvalid
+ Users
+ftObjNm: org.apache.directory.fortress.core.impl.AuditMgrImpl
+ftOpNm: searchInvalidUsers
+
+# getUserAuthZs, org.apache.directory.fortress.core.impl.AuditMgrImpl, AdminPer
+ ms, ARBAC, example.com
+dn: ftOpNm=getUserAuthZs,ftObjNm=org.apache.directory.fortress.core.impl.Audit
+ MgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftRoles: fortress-web-audit-admin
+ftId: 5859cd6d-6a2d-4e73-80ac-69b546b7d3fb
+cn: org.apache.directory.fortress.core.impl.AuditMgrImpl.getUserAuthZs
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AuditMgrImpl.getUserAuthZs
+ftObjNm: org.apache.directory.fortress.core.impl.AuditMgrImpl
+ftOpNm: getUserAuthZs
+
+# rolePermissions, org.apache.directory.fortress.core.impl.DelReviewMgrImpl, Ad
+ minPerms, ARBAC, example.com
+dn: ftOpNm=rolePermissions,ftObjNm=org.apache.directory.fortress.core.impl.Del
+ ReviewMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 5cb6fead-97e8-4b06-ae9b-4b773b0927a8
+cn: org.apache.directory.fortress.core.impl.DelReviewMgrImpl.rolePermissions
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.DelReviewMgrImpl.rolePermi
+ ssions
+ftObjNm: org.apache.directory.fortress.core.impl.DelReviewMgrImpl
+ftOpNm: rolePermissions
+
+# authorizedUsers, org.apache.directory.fortress.core.impl.ReviewMgrImpl, Admin
+ Perms, ARBAC, example.com
+dn: ftOpNm=authorizedUsers,ftObjNm=org.apache.directory.fortress.core.impl.Rev
+ iewMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftRoles: fortress-web-user-admin
+ftId: 2c2da38c-8401-4a21-9295-be9dd136f2b1
+cn: org.apache.directory.fortress.core.impl.ReviewMgrImpl.authorizedUsers
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.ReviewMgrImpl.authorizedUs
+ ers
+ftObjNm: org.apache.directory.fortress.core.impl.ReviewMgrImpl
+ftOpNm: authorizedUsers
+
+# dsdRoleSet, org.apache.directory.fortress.core.impl.ReviewMgrImpl, AdminPerms
+ , ARBAC, example.com
+dn: ftOpNm=dsdRoleSet,ftObjNm=org.apache.directory.fortress.core.impl.ReviewMg
+ rImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 6f39b12a-6992-4a20-bb38-f6f207639c5f
+cn: org.apache.directory.fortress.core.impl.ReviewMgrImpl.dsdRoleSet
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.ReviewMgrImpl.dsdRoleSet
+ftObjNm: org.apache.directory.fortress.core.impl.ReviewMgrImpl
+ftOpNm: dsdRoleSet
+
+# addAscendant, org.apache.directory.fortress.core.impl.AdminMgrImpl, AdminPerm
+ s, ARBAC, example.com
+dn: ftOpNm=addAscendant,ftObjNm=org.apache.directory.fortress.core.impl.AdminM
+ grImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 04b65db3-fa9a-4e66-88fd-2dbc52a266ac
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.addAscendant
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.addAscendant
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: addAscendant
+
+# ROLE_GROUPS, Roles, RBAC, example.com
+dn: cn=ROLE_GROUPS,ou=Roles,ou=RBAC,dc=example,dc=com
+cn: ROLE_GROUPS
+ftId: 34b0cd82-ae21-4cc8-9c5a-6ef66f1db1c2
+objectClass: top
+objectClass: ftRls
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: organizationalRole
+ftCstr: ROLE_GROUPS$0$$$$$$$
+description: Grants Group page access in Fortress Web
+ftRoleName: ROLE_GROUPS
+
+# findRoleConstraints, org.apache.directory.fortress.core.impl.ReviewMgrImpl, A
+ dminPerms, ARBAC, example.com
+dn: ftOpNm=findRoleConstraints,ftObjNm=org.apache.directory.fortress.core.impl
+ .ReviewMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: b715c15d-a85f-4f48-92e4-d3f281bbacc7
+cn: org.apache.directory.fortress.core.impl.ReviewMgrImpl.findRoleConstraints
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.ReviewMgrImpl.findRoleCons
+ traints
+ftObjNm: org.apache.directory.fortress.core.impl.ReviewMgrImpl
+ftOpNm: findRoleConstraints
+
+# addDescendant, org.apache.directory.fortress.core.impl.AdminMgrImpl, AdminPer
+ ms, ARBAC, example.com
+dn: ftOpNm=addDescendant,ftObjNm=org.apache.directory.fortress.core.impl.Admin
+ MgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 838f95d5-acaf-46f3-a80a-5432bc98e10c
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.addDescendant
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.addDescendant
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: addDescendant
+
+# addPermissionAttributeSet, org.apache.directory.fortress.core.impl.AdminMgrIm
+ pl, AdminPerms, ARBAC, example.com
+dn: ftOpNm=addPermissionAttributeSet,ftObjNm=org.apache.directory.fortress.cor
+ e.impl.AdminMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: dfe3627b-c1cb-4212-b7f8-7541bafac30e
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.addPermissionAttribut
+ eSet
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.addPermission
+ AttributeSet
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: addPermissionAttributeSet
+
+# addSsdRoleMember, org.apache.directory.fortress.core.impl.AdminMgrImpl, Admin
+ Perms, ARBAC, example.com
+dn: ftOpNm=addSsdRoleMember,ftObjNm=org.apache.directory.fortress.core.impl.Ad
+ minMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 5056f05f-e23f-4b9a-96bd-8a6e2133e457
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.addSsdRoleMember
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.addSsdRoleMem
+ ber
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: addSsdRoleMember
+
+# addDsdRoleMember, org.apache.directory.fortress.core.impl.AdminMgrImpl, Admin
+ Perms, ARBAC, example.com
+dn: ftOpNm=addDsdRoleMember,ftObjNm=org.apache.directory.fortress.core.impl.Ad
+ minMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 9606d0a4-d1ec-4310-b933-2f396c809017
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.addDsdRoleMember
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.addDsdRoleMem
+ ber
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: addDsdRoleMember
+
+# updateSsdSet, org.apache.directory.fortress.core.impl.AdminMgrImpl, AdminPerm
+ s, ARBAC, example.com
+dn: ftOpNm=updateSsdSet,ftObjNm=org.apache.directory.fortress.core.impl.AdminM
+ grImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: ef65c2ff-26d4-4b5e-8598-ff8ff77d5eb0
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.updateSsdSet
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.updateSsdSet
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: updateSsdSet
+
+# ROLE_USEROUS, Roles, RBAC, example.com
+dn: cn=ROLE_USEROUS,ou=Roles,ou=RBAC,dc=example,dc=com
+cn: ROLE_USEROUS
+ftId: 731f1056-21a8-441a-a47e-c27563baf6af
+objectClass: top
+objectClass: ftRls
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: organizationalRole
+ftCstr: ROLE_USEROUS$0$$$$$$$
+description: Grants User Organization page access in Fortress Web
+ftRoleName: ROLE_USEROUS
+
+# addProperty, org.apache.directory.fortress.core.impl.GroupMgrImpl, AdminPerms
+ , ARBAC, example.com
+dn: ftOpNm=addProperty,ftObjNm=org.apache.directory.fortress.core.impl.GroupMg
+ rImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftRoles: fortress-web-user-admin
+ftId: a6666527-a9da-4ab9-b539-3c381bb02d26
+cn: org.apache.directory.fortress.core.impl.GroupMgrImpl.addProperty
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.GroupMgrImpl.addProperty
+ftObjNm: org.apache.directory.fortress.core.impl.GroupMgrImpl
+ftOpNm: addProperty
+
+# deleteDsdSet, org.apache.directory.fortress.core.impl.AdminMgrImpl, AdminPerm
+ s, ARBAC, example.com
+dn: ftOpNm=deleteDsdSet,ftObjNm=org.apache.directory.fortress.core.impl.AdminM
+ grImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 462ade79-d69e-4de5-ab47-0d238b6b0104
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.deleteDsdSet
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.deleteDsdSet
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: deleteDsdSet
+
+# ssdRoleSets, org.apache.directory.fortress.core.impl.ReviewMgrImpl, AdminPerm
+ s, ARBAC, example.com
+dn: ftOpNm=ssdRoleSets,ftObjNm=org.apache.directory.fortress.core.impl.ReviewM
+ grImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 9e0764f7-6e67-4813-a59f-fd4a3144b584
+cn: org.apache.directory.fortress.core.impl.ReviewMgrImpl.ssdRoleSets
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.ReviewMgrImpl.ssdRoleSets
+ftObjNm: org.apache.directory.fortress.core.impl.ReviewMgrImpl
+ftOpNm: ssdRoleSets
+
+# Config, example.com
+dn: ou=Config,dc=example,dc=com
+ou: Config
+objectclass: top
+objectclass: organizationalUnit
+description: Fortress Configuration Realms
+
+# deleteInheritance, org.apache.directory.fortress.core.impl.AdminMgrImpl, Admi
+ nPerms, ARBAC, example.com
+dn: ftOpNm=deleteInheritance,ftObjNm=org.apache.directory.fortress.core.impl.A
+ dminMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 773d915d-375b-4a7a-8898-0f2b5686a7ee
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.deleteInheritance
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.deleteInherit
+ ance
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: deleteInheritance
+
+# Constraints, RBAC, example.com
+dn: ou=Constraints,ou=RBAC,dc=example,dc=com
+ou: Constraints
+objectclass: top
+objectclass: organizationalUnit
+description: Fortress Separation of Duty Constraints
+
+# permissionRoles, org.apache.directory.fortress.core.impl.ReviewMgrImpl, Admin
+ Perms, ARBAC, example.com
+dn: ftOpNm=permissionRoles,ftObjNm=org.apache.directory.fortress.core.impl.Rev
+ iewMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 53137dd8-4ddd-4ae5-8fe9-546abe839df2
+cn: org.apache.directory.fortress.core.impl.ReviewMgrImpl.permissionRoles
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.ReviewMgrImpl.permissionRo
+ les
+ftObjNm: org.apache.directory.fortress.core.impl.ReviewMgrImpl
+ftOpNm: permissionRoles
+
+# findWithUsers, org.apache.directory.fortress.core.impl.GroupMgrImpl, AdminPer
+ ms, ARBAC, example.com
+dn: ftOpNm=findWithUsers,ftObjNm=org.apache.directory.fortress.core.impl.Group
+ MgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftRoles: fortress-web-user-admin
+ftId: 3391736a-a93a-47a9-9187-4074f6bb4d4e
+cn: org.apache.directory.fortress.core.impl.GroupMgrImpl.findWithUsers
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.GroupMgrImpl.findWithUsers
+ftObjNm: org.apache.directory.fortress.core.impl.GroupMgrImpl
+ftOpNm: findWithUsers
+
+# manage-bus-probs, AdminPerms, ARBAC, example.com
+dn: ftObjNm=manage-bus-probs,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ou: default
+ftId: 4cc3661a-a2db-4c98-8412-f9596c60b7b2
+ftModCode: AdminMgrImpl.updatePermObj
+ftModifier: 9bf9d8e1-206c-4b8d-9cba-34ddf6a8d99a
+ftModId: 96f9173d-0a19-4683-ab63-ed34e55823d1
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftObject
+objectClass: organizationalUnit
+description: Archemy Manage Business Problems Object for Admins
+ftObjNm: manage-bus-probs
+
+# Client123, example.com
+dn: ou=Client123,dc=example,dc=com
+ou: Client123
+objectclass: top
+objectclass: organizationalUnit
+description: Client 123 test context
+
+# fortress-core-super-admin, AdminRoles, ARBAC, example.com
+dn: cn=fortress-core-super-admin,ou=AdminRoles,ou=ARBAC,dc=example,dc=com
+roleOccupant: uid=test,ou=People,dc=example,dc=com
+roleOccupant: uid=test3,ou=People,dc=example,dc=com
+ftOSP: APP0
+ftId: 49d0163f-a0a7-4eec-818a-8d2a32ab70b4
+ftRange: [:]
+ftCstr: fortress-core-super-admin$0$0000$0000$none$none$none$none$all
+ftOSU: DEV0
+cn: fortress-core-super-admin
+objectClass: ftPools
+objectClass: top
+objectClass: ftRls
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: organizationalRole
+description: Fortress Super User
+ftRoleName: fortress-core-super-admin
+
+# ROLE_ADMINPERMS, Roles, RBAC, example.com
+dn: cn=ROLE_ADMINPERMS,ou=Roles,ou=RBAC,dc=example,dc=com
+cn: ROLE_ADMINPERMS
+ftId: 67b54078-9ebc-4a65-b6c6-220126db1c4f
+objectClass: top
+objectClass: ftRls
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: organizationalRole
+ftCstr: ROLE_ADMINPERMS$0$$$$$$$
+description: Grants Admin Permission page access in Fortress Web
+ftRoleName: ROLE_ADMINPERMS
+
+# View, register-kad-usage, Permissions, RBAC, example.com
+dn: ftOpNm=View,ftObjNm=register-kad-usage,ou=Permissions,ou=RBAC,dc=example,d
+ c=com
+ftRoles: NormalUser
+ftId: 6b13ea5b-0268-48ef-ac61-3da0e05b5ba1
+ftModCode: AdminMgrImpl.updatePermission
+ftModifier: 9bf9d8e1-206c-4b8d-9cba-34ddf6a8d99a
+ftModId: 5cd25bcd-c81b-4b80-8fa3-3b26baf1266f
+cn: register-kad-usage.View
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: register-kad-usage.View
+description: Archemy Operation Name for Normal Users Register KAD Usage Permis
+ sion Object
+ftObjNm: register-kad-usage
+ftOpNm: View
+
+# ROLE_USERS, Roles, RBAC, example.com
+dn: cn=ROLE_USERS,ou=Roles,ou=RBAC,dc=example,dc=com
+roleOccupant: uid=test1,ou=People,dc=example,dc=com
+ftId: 54e5f097-9f3b-440a-b607-134135c4eec2
+ftCstr: ROLE_USERS$0$$$$$$$
+cn: ROLE_USERS
+objectClass: top
+objectClass: ftRls
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: organizationalRole
+description: Grants User page access in Fortress Web
+ftRoleName: ROLE_USERS
+
+# manage-dimensions, AdminPerms, ARBAC, example.com
+dn: ftObjNm=manage-dimensions,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ou: default
+ftId: 8f9f71ae-8713-4e78-855e-d382e9ec2287
+ftModCode: AdminMgrImpl.addPermObj
+ftModifier: 9bf9d8e1-206c-4b8d-9cba-34ddf6a8d99a
+ftModId: 96f9173d-0a19-4683-ab63-ed34e55823d1
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftObject
+objectClass: organizationalUnit
+description: Archemy Manage Dimensions Permission Object for Admins
+ftObjNm: manage-dimensions
+
+# AdminPerms, ARBAC, example.com
+dn: ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ou: AdminPerms
+objectclass: top
+objectclass: organizationalUnit
+description: Fortress Admin Permissions
+
+# revokePermissionUser, org.apache.directory.fortress.core.impl.AdminMgrImpl, A
+ dminPerms, ARBAC, example.com
+dn: ftOpNm=revokePermissionUser,ftObjNm=org.apache.directory.fortress.core.imp
+ l.AdminMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: cbf9a4be-4de5-4595-8ea9-a2c52f5edec0
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.revokePermissionUser
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.revokePermiss
+ ionUser
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: revokePermissionUser
+
+# ROLE_POLICIES, Roles, RBAC, example.com
+dn: cn=ROLE_POLICIES,ou=Roles,ou=RBAC,dc=example,dc=com
+cn: ROLE_POLICIES
+ftId: b9432e68-7641-41cd-a1cb-6b3973ae09ce
+objectClass: top
+objectClass: ftRls
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: organizationalRole
+ftCstr: ROLE_POLICIES$0$$$$$$$
+description: Grants Password Policy page access in Fortress Web
+ftRoleName: ROLE_POLICIES
+
+# findPermObjs, org.apache.directory.fortress.core.impl.ReviewMgrImpl, AdminPer
+ ms, ARBAC, example.com
+dn: ftOpNm=findPermObjs,ftObjNm=org.apache.directory.fortress.core.impl.Review
+ MgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 8a276e4b-7b2d-49d2-8485-d7f39596d357
+cn: org.apache.directory.fortress.core.impl.ReviewMgrImpl.findPermObjs
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.ReviewMgrImpl.findPermObjs
+ftObjNm: org.apache.directory.fortress.core.impl.ReviewMgrImpl
+ftOpNm: findPermObjs
+
+# OS-P, ARBAC, example.com
+dn: ou=OS-P,ou=ARBAC,dc=example,dc=com
+ou: OS-P
+objectclass: top
+objectclass: organizationalUnit
+description: Fortress Perm Organizational Units
+
+# fortress-web-user-admin, AdminRoles, ARBAC, example.com
+dn: cn=fortress-web-user-admin,ou=AdminRoles,ou=ARBAC,dc=example,dc=com
+roleOccupant: uid=test1,ou=People,dc=example,dc=com
+ftOSP: APP0
+ftId: 5fcfeddc-ce49-4eb7-b4b9-fcff5571ec3d
+ftRange: [:]
+ftCstr: fortress-web-user-admin$0$0000$0000$none$none$none$none$all
+ftOSU: DEV0
+cn: fortress-web-user-admin
+objectClass: ftPools
+objectClass: top
+objectClass: ftRls
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: organizationalRole
+description: Fortress User Admin
+ftRoleName: fortress-web-user-admin
+
+# org.apache.directory.fortress.core.impl.DelAccessMgrImpl, AdminPerms, ARBAC, 
+ example.com
+dn: ftObjNm=org.apache.directory.fortress.core.impl.DelAccessMgrImpl,ou=AdminP
+ erms,ou=ARBAC,dc=example,dc=com
+ou: default
+ftId: 3ef9d82d-fd6b-42b8-8726-04b6500e8cea
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftObject
+objectClass: organizationalUnit
+ftType: ARBAC
+description: Delegated Access Manager Policies
+ftObjNm: org.apache.directory.fortress.core.impl.DelAccessMgrImpl
+
+# add, org.apache.directory.fortress.core.impl.PwPolicyMgrImpl, AdminPerms, ARB
+ AC, example.com
+dn: ftOpNm=add,ftObjNm=org.apache.directory.fortress.core.impl.PwPolicyMgrImpl
+ ,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 48947014-77b1-4c0e-960e-20600133fb2c
+cn: org.apache.directory.fortress.core.impl.PwPolicyMgrImpl.add
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.PwPolicyMgrImpl.add
+ftObjNm: org.apache.directory.fortress.core.impl.PwPolicyMgrImpl
+ftOpNm: add
+
+# deleteProperty, org.apache.directory.fortress.core.impl.GroupMgrImpl, AdminPe
+ rms, ARBAC, example.com
+dn: ftOpNm=deleteProperty,ftObjNm=org.apache.directory.fortress.core.impl.Grou
+ pMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftRoles: fortress-web-user-admin
+ftId: 190f0fc8-6c55-44c0-8342-d7e54f7b9a50
+cn: org.apache.directory.fortress.core.impl.GroupMgrImpl.deleteProperty
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.GroupMgrImpl.deletePropert
+ y
+ftObjNm: org.apache.directory.fortress.core.impl.GroupMgrImpl
+ftOpNm: deleteProperty
+
+# AdminRoles, ARBAC, example.com
+dn: ou=AdminRoles,ou=ARBAC,dc=example,dc=com
+ou: AdminRoles
+objectclass: top
+objectclass: organizationalUnit
+description: Fortress AdminRoles
+
+# assignedRoles, org.apache.directory.fortress.core.impl.ReviewMgrImpl, AdminPe
+ rms, ARBAC, example.com
+dn: ftOpNm=assignedRoles,ftObjNm=org.apache.directory.fortress.core.impl.Revie
+ wMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftRoles: fortress-web-user-admin
+ftId: 02bba5d7-508e-42aa-9758-7b263966af16
+cn: org.apache.directory.fortress.core.impl.ReviewMgrImpl.assignedRoles
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.ReviewMgrImpl.assignedRole
+ s
+ftObjNm: org.apache.directory.fortress.core.impl.ReviewMgrImpl
+ftOpNm: assignedRoles
+
+# readPermission, org.apache.directory.fortress.core.impl.ReviewMgrImpl, AdminP
+ erms, ARBAC, example.com
+dn: ftOpNm=readPermission,ftObjNm=org.apache.directory.fortress.core.impl.Revi
+ ewMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: ac01ce2c-3d42-494f-b9b3-2573e30a23c9
+cn: org.apache.directory.fortress.core.impl.ReviewMgrImpl.readPermission
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.ReviewMgrImpl.readPermissi
+ on
+ftObjNm: org.apache.directory.fortress.core.impl.ReviewMgrImpl
+ftOpNm: readPermission
+
+# deletePermObj, org.apache.directory.fortress.core.impl.AdminMgrImpl, AdminPer
+ ms, ARBAC, example.com
+dn: ftOpNm=deletePermObj,ftObjNm=org.apache.directory.fortress.core.impl.Admin
+ MgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: b98f650d-a813-4096-8305-61f5e853d386
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.deletePermObj
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.deletePermObj
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: deletePermObj
+
+# changePassword, org.apache.directory.fortress.core.impl.AdminMgrImpl, AdminPe
+ rms, ARBAC, example.com
+dn: ftOpNm=changePassword,ftObjNm=org.apache.directory.fortress.core.impl.Admi
+ nMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftRoles: fortress-web-user-admin
+ftId: 43b8774e-965b-4c8e-b334-a171aaa8bc17
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.changePassword
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.changePasswor
+ d
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: changePassword
+
+# findPermissions, org.apache.directory.fortress.core.impl.ReviewMgrImpl, Admin
+ Perms, ARBAC, example.com
+dn: ftOpNm=findPermissions,ftObjNm=org.apache.directory.fortress.core.impl.Rev
+ iewMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftRoles: fortress-web-audit-admin
+ftRoles: fortress-web-user-admin
+ftId: 48b738a1-2147-4353-97e1-7e24b2212e27
+cn: org.apache.directory.fortress.core.impl.ReviewMgrImpl.findPermissions
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.ReviewMgrImpl.findPermissi
+ ons
+ftObjNm: org.apache.directory.fortress.core.impl.ReviewMgrImpl
+ftOpNm: findPermissions
+
+# Admin, AdminRoles, ARBAC, example.com
+dn: cn=Admin,ou=AdminRoles,ou=ARBAC,dc=example,dc=com
+roleOccupant: uid=sa9884@nyu.edu,ou=People,dc=example,dc=com
+ftId: 83c5f653-670b-4fe1-8e0b-d6b5f968e777
+ftModCode: DelAdminMgrImpl.assignUser
+ftModifier: 9bf9d8e1-206c-4b8d-9cba-34ddf6a8d99a
+ftCstr: Admin$0$$$$$$$
+ftModId: f1539780-b38b-4b47-9327-14c5c44c8f2c
+cn: Admin
+objectClass: ftPools
+objectClass: top
+objectClass: ftRls
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: organizationalRole
+description: Archemy Admin Roles
+ftRoleName: Admin
+
+# deleteInheritanceOU, org.apache.directory.fortress.core.impl.DelAdminMgrImpl,
+  AdminPerms, ARBAC, example.com
+dn: ftOpNm=deleteInheritanceOU,ftObjNm=org.apache.directory.fortress.core.impl
+ .DelAdminMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: d3d6ff36-e6c5-4e60-8dcc-0f92039c50c6
+cn: org.apache.directory.fortress.core.impl.DelAdminMgrImpl.deleteInheritanceO
+ U
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.DelAdminMgrImpl.deleteInhe
+ ritanceOU
+ftObjNm: org.apache.directory.fortress.core.impl.DelAdminMgrImpl
+ftOpNm: deleteInheritanceOU
+
+# disableRoleConstraint, org.apache.directory.fortress.core.impl.AdminMgrImpl, 
+ AdminPerms, ARBAC, example.com
+dn: ftOpNm=disableRoleConstraint,ftObjNm=org.apache.directory.fortress.core.im
+ pl.AdminMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 13df67ea-3eb8-4cef-8f57-860b7f11cf1b
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.disableRoleConstraint
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.disableRoleCo
+ nstraint
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: disableRoleConstraint
+
+# deletePermissionAttributeSet, org.apache.directory.fortress.core.impl.AdminMg
+ rImpl, AdminPerms, ARBAC, example.com
+dn: ftOpNm=deletePermissionAttributeSet,ftObjNm=org.apache.directory.fortress.
+ core.impl.AdminMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: b60d00c7-9e41-4ffd-b442-cf8247288c22
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.deletePermissionAttri
+ buteSet
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.deletePermiss
+ ionAttributeSet
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: deletePermissionAttributeSet
+
+# addRole, org.apache.directory.fortress.core.impl.DelAdminMgrImpl, AdminPerms,
+  ARBAC, example.com
+dn: ftOpNm=addRole,ftObjNm=org.apache.directory.fortress.core.impl.DelAdminMgr
+ Impl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 184e561b-b48d-4090-a134-8ab90fdd701b
+cn: org.apache.directory.fortress.core.impl.DelAdminMgrImpl.addRole
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.DelAdminMgrImpl.addRole
+ftObjNm: org.apache.directory.fortress.core.impl.DelAdminMgrImpl
+ftOpNm: addRole
+
+# createSsdSet, org.apache.directory.fortress.core.impl.AdminMgrImpl, AdminPerm
+ s, ARBAC, example.com
+dn: ftOpNm=createSsdSet,ftObjNm=org.apache.directory.fortress.core.impl.AdminM
+ grImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: c4677282-5a19-43c3-9f71-3ee724205817
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.createSsdSet
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.createSsdSet
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: createSsdSet
+
+# app0, OS-P, ARBAC, example.com
+dn: ou=app0,ou=OS-P,ou=ARBAC,dc=example,dc=com
+ou: app0
+ftId: fdfaa1f0-69e5-4e83-a880-ba2aa37ecdb2
+objectClass: top
+objectClass: ftMods
+objectClass: ftOrgUnit
+objectClass: organizationalUnit
+description: Default Fortress Permission OU
+
+# createDsdSet, org.apache.directory.fortress.core.impl.AdminMgrImpl, AdminPerm
+ s, ARBAC, example.com
+dn: ftOpNm=createDsdSet,ftObjNm=org.apache.directory.fortress.core.impl.AdminM
+ grImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 39ab1f17-9ba5-4163-9b17-a78618f45447
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.createDsdSet
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.createDsdSet
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: createDsdSet
+
+# View, manage-bus-probs, AdminPerms, ARBAC, example.com
+dn: ftOpNm=View,ftObjNm=manage-bus-probs,ou=AdminPerms,ou=ARBAC,dc=example,dc=
+ com
+ftRoles: Admin
+ftId: 3b520337-bcb0-4902-944e-2bc707972988
+ftModCode: AdminMgrImpl.addPermission
+ftModifier: 9bf9d8e1-206c-4b8d-9cba-34ddf6a8d99a
+ftModId: aed4c996-1970-4dda-acab-6b9b96241f7b
+cn: manage-bus-probs.View
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: manage-bus-probs.View
+description: Archemy Admin Operation Name for Manage Business Problems
+ftObjNm: manage-bus-probs
+ftOpNm: View
+
+# removePermissionAttributeFromSet, org.apache.directory.fortress.core.impl.Adm
+ inMgrImpl, AdminPerms, ARBAC, example.com
+dn: ftOpNm=removePermissionAttributeFromSet,ftObjNm=org.apache.directory.fortr
+ ess.core.impl.AdminMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 92164e08-f897-4c17-b496-608d01dded5b
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.removePermissionAttri
+ buteFromSet
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.removePermiss
+ ionAttributeFromSet
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: removePermissionAttributeFromSet
+
+# View, customer-profile, Permissions, RBAC, example.com
+dn: ftOpNm=View,ftObjNm=customer-profile,ou=Permissions,ou=RBAC,dc=example,dc=
+ com
+ftRoles: NormalUser
+ftId: a26653cf-16a9-4395-aa41-0a726f41467e
+ftModCode: AdminMgrImpl.updatePermission
+ftModifier: 9bf9d8e1-206c-4b8d-9cba-34ddf6a8d99a
+ftModId: b8ac862d-74ba-44f8-8d6c-a9571b7b7f8f
+cn: customer-profile.View
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: customer-profile.View
+description: Archemy Operation Name for Normal Users Customer Profile Permissi
+ on Object
+ftObjNm: customer-profile
+ftOpNm: View
+
+# dsdRoleSetRoles, org.apache.directory.fortress.core.impl.ReviewMgrImpl, Admin
+ Perms, ARBAC, example.com
+dn: ftOpNm=dsdRoleSetRoles,ftObjNm=org.apache.directory.fortress.core.impl.Rev
+ iewMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: f003eb0b-3a0a-4a42-8bf6-23e0075127f5
+cn: org.apache.directory.fortress.core.impl.ReviewMgrImpl.dsdRoleSetRoles
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.ReviewMgrImpl.dsdRoleSetRo
+ les
+ftObjNm: org.apache.directory.fortress.core.impl.ReviewMgrImpl
+ftOpNm: dsdRoleSetRoles
+
+# test, People, example.com
+dn: uid=test,ou=People,dc=example,dc=com
+ftProps: initAttrArrays:
+ftARC: fortress-core-super-admin$0$0000$0000$none$none$none$none$all$U:DEV0$P:
+ APP0$R:[:]
+ou: demousrs1
+ftId: 9bf9d8e1-206c-4b8d-9cba-34ddf6a8d99a
+ftARA: fortress-core-super-admin
+ftRA: fortress-web-group-admin-user
+ftRA: fortress-web-super-user
+ftCstr: test$0$0000$0000$20090101$20990101$none$none$1234567
+ftRC: fortress-web-group-admin-user$0$0000$0000$none$none$none$none$all
+ftRC: fortress-web-super-user$0$0000$0000$none$none$none$none$all
+displayName: test
+sn: user
+cn: test
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: person
+objectClass: organizationalPerson
+objectClass: ftUserAttrs
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: extensibleObject
+jpegPhoto:: /9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw
+ 8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRw
+ hMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAEs
+ ASwDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEA
+ wUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKS
+ o0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqK
+ jpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QA
+ HwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEB
+ SExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSE
+ lKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba
+ 3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD3+iii
+ gAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKAC
+ iiigAooooAKKKKACiiigAopM0tABRRSUALSZoo7UALmkzS0lAC5ozRRQAmaM0tJQAtISAMngDrVPV
+ NWsNFsXvdSuo7a2TrJIeK5OP4s+Ab+Q2h162If5SJkZUPbBLDFAHQy+LfDkM5gl8QaVHMDgxveRhg
+ fTGc1rRyJKivGyujDIZTkGvIPHXwa0HxNpMmq+Fkgtb/YZIxbsPIuPbA4BPYivGPBfxD1/wAAawIv
+ Nmkskk2XNhMTjg4OAfusP/10AfZFGap6VqdrrOlWupWUge2uY1ljb2Iq3QAtGaKTNABmlopKADNLS
+ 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
+ 9E0TQtN8OaVFpuk2qW1pF91F7nuSTyT7mgD40n1G60HSdf8JyBgZb2PzOeMxFgfzO38q+ko/hpFqv
+ we0vwrPcyWUqQpM8iAHExyzBh3GWNeL3FjbeMv2gpra1iBtJtUJkA6MkfMh/Hax/GvrKgDyHSfEmt
+ fC+2h0jxXokX9jR4SLV9Kh/dgesiAcH36+xrrfFPjLToPhtqniDS76G5i+zssMkT5HmN8qj2OSOOt
+ ddJGk0bRyorowwysMgj0Irybxb8LoTqVha+HNNaDT9Rv4pdVWNwIUjjJOQpPBO48DjigDsvhxon/A
+ Aj/AMPtHsWXEvkCWX13v8x/nj8K4H4JXkA8VeOLIuona+81V7lQ8gJ/AkfnXs4AUAAYAHFeezfBvw
+ zIb2WKXULe8upzcfaobjbJGxzkKQPunPQ0Ac48i6n+09CbZg40/TysxXkKdp4P/fYruPFXxF0Lwo4
+ tZZXvNUk4i060XzJnJ6Agfd/H8M07wb8PNE8EC5k04TzXdz/rrq5ffIw64z2Geas+H/A+geGrm4vL
+ CyU31w7SS3UvzysWOSMnoPYUAefL4F8Q/ELxFZ+IvE1tbaDb2zh4LW2QG6cA5HmSdv8APAr2SkpaA
+ CiiigAooooAKKKKACiiigAxRRRQAYooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACkIyMG
+ looAwtM8F+GtG1H+0NO0WztrzBHnRx4bnrz71u0UUAFFFFABRRRQAYoxRRQAYooooAKKKKACiiigA
+ ooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACii
+ igAooooAKKKKAP/Z
+description: Fortress Web Demo User
+userPassword:: e1NTSEF9WGRWZU5KMCt0cnhVS21jQVRqWDVPN0w2TlE1K3JUWU1TTWlFTUE9PQ=
+ =
+uid: test
+
+# delete-catalog, searchoraddcatalog, AdminPerms, ARBAC, example.com
+dn: ftOpNm=delete-catalog,ftObjNm=searchoraddcatalog,ou=AdminPerms,ou=ARBAC,dc
+ =example,dc=com
+ftRoles: Admin
+ftId: 8588d6b3-63f8-4c34-a736-c23c983d42be
+ftModCode: AdminMgrImpl.addPermission
+ftModifier: 9bf9d8e1-206c-4b8d-9cba-34ddf6a8d99a
+ftModId: 361761fc-e23a-4112-8a85-c9d6429ceb68
+cn: searchoraddcatalog.delete-catalog
+objectClass: top
+objectClass: ftProperties
+objectClass: ftOperation
+objectClass: ftMods
+objectClass: organizationalRole
+ftPermName: searchoraddcatalog.delete-catalog
+description: Archemy Admins Delete Catalog Operation Name for Search and Add C
+ atalog Permission Object
+ftObjNm: searchoraddcatalog
+ftOpNm: delete-catalog
+
+# org.apache.directory.fortress.core.impl.AuditMgrImpl, AdminPerms, ARBAC, exam
+ ple.com
+dn: ftObjNm=org.apache.directory.fortress.core.impl.AuditMgrImpl,ou=AdminPerms
+ ,ou=ARBAC,dc=example,dc=com
+ou: default
+ftId: 62a5c9f0-721b-4ea0-ba71-7d1a0846eef7
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftObject
+objectClass: organizationalUnit
+ftType: ARBAC
+description: RBAC audit review
+ftObjNm: org.apache.directory.fortress.core.impl.AuditMgrImpl
+
+# org.apache.directory.fortress.core.impl.AdminMgrImpl, AdminPerms, ARBAC, exam
+ ple.com
+dn: ftObjNm=org.apache.directory.fortress.core.impl.AdminMgrImpl,ou=AdminPerms
+ ,ou=ARBAC,dc=example,dc=com
+ou: default
+ftId: abbc4bf7-20f1-414c-b40a-9216d4dfa3f2
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftObject
+objectClass: organizationalUnit
+ftType: ARBAC
+description: RBAC admin policies
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+
+# addDescendantRole, org.apache.directory.fortress.core.impl.DelAdminMgrImpl, A
+ dminPerms, ARBAC, example.com
+dn: ftOpNm=addDescendantRole,ftObjNm=org.apache.directory.fortress.core.impl.D
+ elAdminMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: bfee50e5-6088-441c-9cdd-19916073f046
+cn: org.apache.directory.fortress.core.impl.DelAdminMgrImpl.addDescendantRole
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.DelAdminMgrImpl.addDescend
+ antRole
+ftObjNm: org.apache.directory.fortress.core.impl.DelAdminMgrImpl
+ftOpNm: addDescendantRole
+
+# searchoraddcatalog, AdminPerms, ARBAC, example.com
+dn: ftObjNm=searchoraddcatalog,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ou: default
+ftId: dfe90523-4b57-4313-8005-efe9be8a11c4
+ftModCode: AdminMgrImpl.updatePermObj
+ftModifier: 9bf9d8e1-206c-4b8d-9cba-34ddf6a8d99a
+ftModId: 18fba76b-b15d-457c-b85c-ecd1d0dc2f5e
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftObject
+objectClass: organizationalUnit
+description: Archemy Admins Add Catalog Operation Name for Search and Add Cata
+ log Permission Object
+ftObjNm: searchoraddcatalog
+
+# dsdRoleSets, org.apache.directory.fortress.core.impl.ReviewMgrImpl, AdminPerm
+ s, ARBAC, example.com
+dn: ftOpNm=dsdRoleSets,ftObjNm=org.apache.directory.fortress.core.impl.ReviewM
+ grImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 955e0c92-b763-4cd9-95b5-0829cd1a4381
+cn: org.apache.directory.fortress.core.impl.ReviewMgrImpl.dsdRoleSets
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.ReviewMgrImpl.dsdRoleSets
+ftObjNm: org.apache.directory.fortress.core.impl.ReviewMgrImpl
+ftOpNm: dsdRoleSets
+
+# assignedUsers, org.apache.directory.fortress.core.impl.ReviewMgrImpl, AdminPe
+ rms, ARBAC, example.com
+dn: ftOpNm=assignedUsers,ftObjNm=org.apache.directory.fortress.core.impl.Revie
+ wMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftRoles: fortress-web-user-admin
+ftId: 7b5f21bb-d5ad-4ba9-9612-49b0b0d1e747
+cn: org.apache.directory.fortress.core.impl.ReviewMgrImpl.assignedUsers
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.ReviewMgrImpl.assignedUser
+ s
+ftObjNm: org.apache.directory.fortress.core.impl.ReviewMgrImpl
+ftOpNm: assignedUsers
+
+# deleteDsdRoleMember, org.apache.directory.fortress.core.impl.AdminMgrImpl, Ad
+ minPerms, ARBAC, example.com
+dn: ftOpNm=deleteDsdRoleMember,ftObjNm=org.apache.directory.fortress.core.impl
+ .AdminMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 78ca16d1-5e9f-431d-9b7d-305aa30c3783
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.deleteDsdRoleMember
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.deleteDsdRole
+ Member
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: deleteDsdRoleMember
+
+# addInheritance, org.apache.directory.fortress.core.impl.AdminMgrImpl, AdminPe
+ rms, ARBAC, example.com
+dn: ftOpNm=addInheritance,ftObjNm=org.apache.directory.fortress.core.impl.Admi
+ nMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: be02053d-5996-4921-90b6-f5bca6b4c83c
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.addInheritance
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.addInheritanc
+ e
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: addInheritance
+
+# removeRoleConstraint, org.apache.directory.fortress.core.impl.AdminMgrImpl, A
+ dminPerms, ARBAC, example.com
+dn: ftOpNm=removeRoleConstraint,ftObjNm=org.apache.directory.fortress.core.imp
+ l.AdminMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 8840a063-b9d2-448e-9e5a-c7cf41fc17ba
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.removeRoleConstraint
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.removeRoleCon
+ straint
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: removeRoleConstraint
+
+# readUser, org.apache.directory.fortress.core.impl.ReviewMgrImpl, AdminPerms, 
+ ARBAC, example.com
+dn: ftOpNm=readUser,ftObjNm=org.apache.directory.fortress.core.impl.ReviewMgrI
+ mpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftRoles: fortress-web-audit-admin
+ftRoles: fortress-web-user-admin
+ftId: 57c7d240-75c8-474f-ab30-81ed494d4d16
+cn: org.apache.directory.fortress.core.impl.ReviewMgrImpl.readUser
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.ReviewMgrImpl.readUser
+ftObjNm: org.apache.directory.fortress.core.impl.ReviewMgrImpl
+ftOpNm: readUser
+
+# deassignUser, org.apache.directory.fortress.core.impl.AdminMgrImpl, AdminPerm
+ s, ARBAC, example.com
+dn: ftOpNm=deassignUser,ftObjNm=org.apache.directory.fortress.core.impl.AdminM
+ grImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftRoles: fortress-web-user-admin
+ftId: e6eb7ed2-12a5-457e-9955-0b851a1097c4
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.deassignUser
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.deassignUser
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: deassignUser
+
+# unlockUserAccount, org.apache.directory.fortress.core.impl.AdminMgrImpl, Admi
+ nPerms, ARBAC, example.com
+dn: ftOpNm=unlockUserAccount,ftObjNm=org.apache.directory.fortress.core.impl.A
+ dminMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftRoles: fortress-web-user-admin
+ftId: 637754b3-2b6d-4f49-a192-9161acc4ecd6
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.unlockUserAccount
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.unlockUserAcc
+ ount
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: unlockUserAccount
+
+# findPermsByObj, org.apache.directory.fortress.core.impl.ReviewMgrImpl, AdminP
+ erms, ARBAC, example.com
+dn: ftOpNm=findPermsByObj,ftObjNm=org.apache.directory.fortress.core.impl.Revi
+ ewMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 30faef96-7ea2-4b22-9568-f4f3b1ec5600
+cn: org.apache.directory.fortress.core.impl.ReviewMgrImpl.findPermsByObj
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.ReviewMgrImpl.findPermsByO
+ bj
+ftObjNm: org.apache.directory.fortress.core.impl.ReviewMgrImpl
+ftOpNm: findPermsByObj
+
+# deleteSsdRoleMember, org.apache.directory.fortress.core.impl.AdminMgrImpl, Ad
+ minPerms, ARBAC, example.com
+dn: ftOpNm=deleteSsdRoleMember,ftObjNm=org.apache.directory.fortress.core.impl
+ .AdminMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 138a5294-ae41-4b42-bee4-c8ac28e835b8
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.deleteSsdRoleMember
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.deleteSsdRole
+ Member
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: deleteSsdRoleMember
+
+# updateUser, org.apache.directory.fortress.core.impl.AdminMgrImpl, AdminPerms,
+  ARBAC, example.com
+dn: ftOpNm=updateUser,ftObjNm=org.apache.directory.fortress.core.impl.AdminMgr
+ Impl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftRoles: fortress-web-user-admin
+ftId: 76b8bebc-cf24-4d3c-bdaf-0a69cfa87842
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.updateUser
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.updateUser
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: updateUser
+
+# ssdRoleSet, org.apache.directory.fortress.core.impl.ReviewMgrImpl, AdminPerms
+ , ARBAC, example.com
+dn: ftOpNm=ssdRoleSet,ftObjNm=org.apache.directory.fortress.core.impl.ReviewMg
+ rImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 704b683f-d685-4ba5-867c-22d0ce118b69
+cn: org.apache.directory.fortress.core.impl.ReviewMgrImpl.ssdRoleSet
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.ReviewMgrImpl.ssdRoleSet
+ftObjNm: org.apache.directory.fortress.core.impl.ReviewMgrImpl
+ftOpNm: ssdRoleSet
+
+# readRole, org.apache.directory.fortress.core.impl.DelReviewMgrImpl, AdminPerm
+ s, ARBAC, example.com
+dn: ftOpNm=readRole,ftObjNm=org.apache.directory.fortress.core.impl.DelReviewM
+ grImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 19669cb5-d230-46f1-89b2-9f7d7258a1a4
+cn: org.apache.directory.fortress.core.impl.DelReviewMgrImpl.readRole
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.DelReviewMgrImpl.readRole
+ftObjNm: org.apache.directory.fortress.core.impl.DelReviewMgrImpl
+ftOpNm: readRole
+
+# update, org.apache.directory.fortress.core.impl.PwPolicyMgrImpl, AdminPerms, 
+ ARBAC, example.com
+dn: ftOpNm=update,ftObjNm=org.apache.directory.fortress.core.impl.PwPolicyMgrI
+ mpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 5dbe72ad-5881-4d38-ba95-c7bb281cc9a0
+cn: org.apache.directory.fortress.core.impl.PwPolicyMgrImpl.update
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.PwPolicyMgrImpl.update
+ftObjNm: org.apache.directory.fortress.core.impl.PwPolicyMgrImpl
+ftOpNm: update
+
+# ROLE_DSDS, Roles, RBAC, example.com
+dn: cn=ROLE_DSDS,ou=Roles,ou=RBAC,dc=example,dc=com
+cn: ROLE_DSDS
+ftId: 97985c57-0951-4c39-b7a3-7829bea35206
+objectClass: top
+objectClass: ftRls
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: organizationalRole
+ftCstr: ROLE_DSDS$0$$$$$$$
+description: Grants Dynamic SoD page access in Fortress Web
+ftRoleName: ROLE_DSDS
+
+# disableUser, org.apache.directory.fortress.core.impl.AdminMgrImpl, AdminPerms
+ , ARBAC, example.com
+dn: ftOpNm=disableUser,ftObjNm=org.apache.directory.fortress.core.impl.AdminMg
+ rImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftRoles: fortress-web-user-admin
+ftId: 5e0a3631-a6fa-44c6-a8c7-10e29e1a92d5
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.disableUser
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.disableUser
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: disableUser
+
+# ssdRoleSetCardinality, org.apache.directory.fortress.core.impl.ReviewMgrImpl,
+  AdminPerms, ARBAC, example.com
+dn: ftOpNm=ssdRoleSetCardinality,ftObjNm=org.apache.directory.fortress.core.im
+ pl.ReviewMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 9a4a584f-83ec-4cae-958c-3bc9db7faa29
+cn: org.apache.directory.fortress.core.impl.ReviewMgrImpl.ssdRoleSetCardinalit
+ y
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.ReviewMgrImpl.ssdRoleSetCa
+ rdinality
+ftObjNm: org.apache.directory.fortress.core.impl.ReviewMgrImpl
+ftOpNm: ssdRoleSetCardinality
+
+# assign, org.apache.directory.fortress.core.impl.GroupMgrImpl, AdminPerms, ARB
+ AC, example.com
+dn: ftOpNm=assign,ftObjNm=org.apache.directory.fortress.core.impl.GroupMgrImpl
+ ,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftRoles: fortress-web-user-admin
+ftId: 956dc972-107d-4397-827b-1e6def91e4e1
+cn: org.apache.directory.fortress.core.impl.GroupMgrImpl.assign
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.GroupMgrImpl.assign
+ftObjNm: org.apache.directory.fortress.core.impl.GroupMgrImpl
+ftOpNm: assign
+
+# addDescendantOU, org.apache.directory.fortress.core.impl.DelAdminMgrImpl, Adm
+ inPerms, ARBAC, example.com
+dn: ftOpNm=addDescendantOU,ftObjNm=org.apache.directory.fortress.core.impl.Del
+ AdminMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 3af61b1e-77e7-4f35-83d4-fe945216a1ca
+cn: org.apache.directory.fortress.core.impl.DelAdminMgrImpl.addDescendantOU
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.DelAdminMgrImpl.addDescend
+ antOU
+ftObjNm: org.apache.directory.fortress.core.impl.DelAdminMgrImpl
+ftOpNm: addDescendantOU
+
+# ssdSets, org.apache.directory.fortress.core.impl.ReviewMgrImpl, AdminPerms, A
+ RBAC, example.com
+dn: ftOpNm=ssdSets,ftObjNm=org.apache.directory.fortress.core.impl.ReviewMgrIm
+ pl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 1f726d40-1ec9-4e6d-8b88-f1f6e49e5cf1
+cn: org.apache.directory.fortress.core.impl.ReviewMgrImpl.ssdSets
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.ReviewMgrImpl.ssdSets
+ftObjNm: org.apache.directory.fortress.core.impl.ReviewMgrImpl
+ftOpNm: ssdSets
+
+# updateDsdSet, org.apache.directory.fortress.core.impl.AdminMgrImpl, AdminPerm
+ s, ARBAC, example.com
+dn: ftOpNm=updateDsdSet,ftObjNm=org.apache.directory.fortress.core.impl.AdminM
+ grImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 84a70c74-8e0f-470e-a805-d7c1a9fec58e
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.updateDsdSet
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.updateDsdSet
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: updateDsdSet
+
+# ROLE_AUDITOR, Roles, RBAC, example.com
+dn: cn=ROLE_AUDITOR,ou=Roles,ou=RBAC,dc=example,dc=com
+roleOccupant: uid=test2,ou=People,dc=example,dc=com
+ftId: 623f1a78-fe2e-4371-9108-e46f715372f1
+ftCstr: ROLE_AUDITOR$0$$$$$$$
+ftParents: ROLE_AUDIT_AUTHZS
+ftParents: ROLE_AUDIT_BINDS
+ftParents: ROLE_AUDIT_MODS
+cn: ROLE_AUDITOR
+objectClass: top
+objectClass: ftRls
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: organizationalRole
+description: Grants acces to all Audit pages
+ftRoleName: ROLE_AUDITOR
+
+# authorizedRoles, org.apache.directory.fortress.core.impl.ReviewMgrImpl, Admin
+ Perms, ARBAC, example.com
+dn: ftOpNm=authorizedRoles,ftObjNm=org.apache.directory.fortress.core.impl.Rev
+ iewMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftRoles: fortress-web-user-admin
+ftId: 262cdab3-f34a-464d-9d2a-201e6615998b
+cn: org.apache.directory.fortress.core.impl.ReviewMgrImpl.authorizedRoles
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.ReviewMgrImpl.authorizedRo
+ les
+ftObjNm: org.apache.directory.fortress.core.impl.ReviewMgrImpl
+ftOpNm: authorizedRoles
+
+# default, OS-P, ARBAC, example.com
+dn: ou=default,ou=OS-P,ou=ARBAC,dc=example,dc=com
+ou: default
+ftId: 71e63bbc-8042-42ff-94b8-e975c48dd3e9
+objectClass: top
+objectClass: ftMods
+objectClass: ftOrgUnit
+objectClass: organizationalUnit
+description: Default Fortress Permission OU
+
+# checkAccess, org.apache.directory.fortress.core.impl.AccessMgrImpl, AdminPerm
+ s, ARBAC, example.com
+dn: ftOpNm=checkAccess,ftObjNm=org.apache.directory.fortress.core.impl.AccessM
+ grImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: f498bf75-5fb7-4972-8a92-b842545e39bf
+cn: org.apache.directory.fortress.core.impl.AccessMgrImpl.checkAccess
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AccessMgrImpl.checkAccess
+ftObjNm: org.apache.directory.fortress.core.impl.AccessMgrImpl
+ftOpNm: checkAccess
+
+# customer-profile, Permissions, RBAC, example.com
+dn: ftObjNm=customer-profile,ou=Permissions,ou=RBAC,dc=example,dc=com
+ou: default
+ftId: 172949af-9784-44f4-bcca-a526c343328c
+ftModCode: AdminMgrImpl.addPermObj
+ftModifier: 9bf9d8e1-206c-4b8d-9cba-34ddf6a8d99a
+ftModId: 0ed4dd0f-a83b-45d3-a148-12a0dd7c50b5
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftObject
+objectClass: organizationalUnit
+description: Archemy Customer Profile Permission Object for Normal Users
+ftObjNm: customer-profile
+
+# Archemy-Users, OS-U, ARBAC, example.com
+dn: ou=Archemy-Users,ou=OS-U,ou=ARBAC,dc=example,dc=com
+ou: Archemy-Users
+ftId: 802b1592-74e4-42f2-b85c-a4a590c66050
+ftModCode: DelAdminMgrImpl.updateOU
+ftModifier: 9bf9d8e1-206c-4b8d-9cba-34ddf6a8d99a
+ftModId: dda6a528-1c31-404d-8595-52580559ca4d
+objectClass: top
+objectClass: ftMods
+objectClass: ftOrgUnit
+objectClass: organizationalUnit
+description: Archemy Users OU
+
+# Client789, example.com
+dn: ou=Client789,dc=example,dc=com
+ou: Client789
+objectclass: top
+objectclass: organizationalUnit
+description: Client 789 test context
+
+# updatePermission, org.apache.directory.fortress.core.impl.AdminMgrImpl, Admin
+ Perms, ARBAC, example.com
+dn: ftOpNm=updatePermission,ftObjNm=org.apache.directory.fortress.core.impl.Ad
+ minMgrImpl,ou=AdminPerms,ou=ARBAC,dc=example,dc=com
+ftRoles: fortress-core-super-admin
+ftId: 1fc6ab71-071d-4587-910e-556996741c4f
+cn: org.apache.directory.fortress.core.impl.AdminMgrImpl.updatePermission
+objectClass: top
+objectClass: ftProperties
+objectClass: ftMods
+objectClass: ftOperation
+objectClass: organizationalRole
+ftPermName: org.apache.directory.fortress.core.impl.AdminMgrImpl.updatePermiss
+ ion
+ftObjNm: org.apache.directory.fortress.core.impl.AdminMgrImpl
+ftOpNm: updatePermission
+
+# search result
+search: 2
+result: 0 Success
+
+# numResponses: 207
+# numEntries: 206
